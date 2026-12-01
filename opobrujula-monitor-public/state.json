@@ -1,0 +1,1107 @@
+{
+  "monitors": {
+    "boe": {
+      "documents": {},
+      "errors": 0,
+      "initialized": true,
+      "last_check": "01/12/2026 18:06:15",
+      "last_success": "01/12/2026 18:06:15",
+      "links": {},
+      "pending": [],
+      "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "funcion_publica": {
+      "documents": {
+        "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": {
+          "hash": "484d74f46fdc5403b7656927d73acbf441075f523598296f002d4277066f0d22",
+          "title": "Preguntas frecuentes",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": {
+          "hash": "3a6f400f4dc9a169fbceee8ff15699ba0e835b966b31ca8d1e095641db81e792",
+          "title": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202023).pdf": {
+          "hash": "0c07f676910a3047d8da0b973d2d16808c7533a8b7169d2b29b78cbc5881e936",
+          "title": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202023).pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/1%20R.%2020-01-2023%20convocatoria.pdf": {
+          "hash": "45b2203ccd0f9b3a77224e1ae694d1e7362c16c59a8a6570dffc02099d3a9463",
+          "title": "Resolución de 20 de enero de 2023, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso, el acceso y para la estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/1%20R.%2020-01-2023%20convocatoria.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/1%20R.%20conv.%2020-1-23.pdf": {
+          "hash": "45b2203ccd0f9b3a77224e1ae694d1e7362c16c59a8a6570dffc02099d3a9463",
+          "title": "Resolución de 20 de enero de 2023, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso, el acceso y para la estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/1%20R.%20conv.%2020-1-23.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/11%20report_ALGABA%20BERM%C3%9ADEZ_R.%20retroacc%20nombramto%20y%20efectos.pdf": {
+          "hash": "8d3edfa0cda5cbececded8c60e710a6686cc85b3019d8d8a4ba3932f801927f5",
+          "title": "Resolución de 23 de marzo de 2026 dictada en ejecución de sentencia",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/11%20report_ALGABA%20BERM%C3%9ADEZ_R.%20retroacc%20nombramto%20y%20efectos.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/15%20report_NOGUERA%20GARC%C3%8DA_Resoluc%20en%20ejecuc%20resoluc.pdf": {
+          "hash": "3ad6743798afa1c699215126951a34c9d082f056272caa6a79f942df8ea4824c",
+          "title": "Resolución de 3 de julio de 2026 dictada en ejecución de Resolución de la Secretaría de Estado de Función Pública",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/15%20report_NOGUERA%20GARC%C3%8DA_Resoluc%20en%20ejecuc%20resoluc.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/17%20report_GALINDO%20LUQUE_Resoluc%20en%20ejecuc%20resoluc.pdf": {
+          "hash": "31270059d4d0b87cbc33133339558fa3445333d1e5decbfc1b2cb2aa12d499c0",
+          "title": "Resolución de 8 de octubre de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de Resolución de la Secretaría de Estado de Función Pública.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/17%20report_GALINDO%20LUQUE_Resoluc%20en%20ejecuc%20resoluc.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/2%20report_SABOU_Resoluc%20en%20ejecuc%20resoluc.pdf": {
+          "hash": "4d86fba9968d085d82d228461842c44df8d2f10a61ac40be9c3800ae87c993e6",
+          "title": "Resolución de 25 de junio de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de resolución de la Secretaría de Estado de Función Pública",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/2%20report_SABOU_Resoluc%20en%20ejecuc%20resoluc.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/3%20report_GALLARDO%20BAYONA_R.%20modificac%20R.%20oferta%20destinos.pdf": {
+          "hash": "b6c011d99cd7f89bc412c7ed3b3530525857427ad1d076c8a7dccf90d278bfca",
+          "title": "Resolución de 4 de mayo de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/3%20report_GALLARDO%20BAYONA_R.%20modificac%20R.%20oferta%20destinos.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/33%20report_G%C3%93MEZ%20P%C3%89REZ_R.%20modificac%20R.%20nombramto.pdf": {
+          "hash": "e210316cd4555ce992fddd37eb8f548f42b7127e5fb43d1e7c3d986a694e957e",
+          "title": "Resolución de 8 de octubre de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/33%20report_G%C3%93MEZ%20P%C3%89REZ_R.%20modificac%20R.%20nombramto.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/BOE-A-2020-8872.pdf": {
+          "hash": "ad22ecbacef465159c1902090fe2e5dfbe7def444022a929c7c3b8ec486143f8",
+          "title": "Resolución de 30 de julio de 2020, de la Secretaría General de Función Pública, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Sistemas y Tecnologías de la Información de la Administración del Estado.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/BOE-A-2020-8872.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/BOE-A-2021-8892.pdf": {
+          "hash": "f1865bcc69a9ca1878ccf554b06853ef511179eab35439a92cce2056f7cfb728",
+          "title": "Resolución de 26 de mayo de 2021, de la Secretaría de Estado de Política Territorial y Función Pública, por la que se convocan procesos selectivos para ingreso, acceso y estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/BOE-A-2021-8892.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/Convocatoria%209-7-24.pdf": {
+          "hash": "69d484935addb549c036e341d1f8292be3d74c8dad6e6e0411a07b441cbca720",
+          "title": "Resolución de 9 de julio de 2024, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/Convocatoria%209-7-24.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_APELL%C3%81NIZ%20CENGOTITABENGOA_R.%20modific.%20R.%20oferta%20destinos%202022.pdf": {
+          "hash": "13e6d2c0be784a0772480ee9dcb7748e6be1a00ebdcb49c025f7228a402f6269",
+          "title": "Resolución de 12 de octubre de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_APELL%C3%81NIZ%20CENGOTITABENGOA_R.%20modific.%20R.%20oferta%20destinos%202022.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_G%C3%93MEZ%20P%C3%89REZ_R.%20modificac.%20R.oferta%20destinos.pdf": {
+          "hash": "dfe6a8ad14e00a642d681de836d0c8b0ae8b53ea0ccf8cfbbc775e9e3c9b86c2",
+          "title": "Resolución de 17 de junio de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_G%C3%93MEZ%20P%C3%89REZ_R.%20modificac.%20R.oferta%20destinos.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_M%C3%89NDEZ%20DOM%C3%8DNGUEZ_R.%20modif%20R.%20aprobados.pdf": {
+          "hash": "2a900995f8a9430083af65c696961b476f5629b9611a1676abf55a567c94a6e3",
+          "title": "Resolución de 17 de octubre de 2025 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_M%C3%89NDEZ%20DOM%C3%8DNGUEZ_R.%20modif%20R.%20aprobados.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_PULIDO%20RIVERA_R.%20modificac%20R.%20destinos.pdf": {
+          "hash": "65a9c980d1de214972ac426899d745934760b925094a48902adb77b8002d592f",
+          "title": "Resolución de 10 de abril de 2026 dictada en ejecución de Resolución de la Secretaría de Estado de Función Pública",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_PULIDO%20RIVERA_R.%20modificac%20R.%20destinos.pdf"
+        },
+        "https://digital.gob.es/content/dam/sgad/sefp/es/mod/Notainstruccionesofertadestinos11042024.pdf": {
+          "hash": "ecd96bff24834a07b4a2842fd08fbaa6e7b3c365bf1768de54db878cae20e59a",
+          "title": "Requisitos técnicos para la solicitud de destinos de las personas aspirantes de ingreso libre",
+          "url": "https://digital.gob.es/content/dam/sgad/sefp/es/mod/Notainstruccionesofertadestinos11042024.pdf"
+        },
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/Convocatoria.pdf.pdf": {
+          "hash": "bc0c14de3e20ebba26966687236cb082947749ef09335687637fc1b4d120634b",
+          "title": "Resolución de 14 de junio de 2019, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para ingreso o acceso a Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+          "url": "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/Convocatoria.pdf.pdf"
+        },
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/Resolucion26mayo2021SEPTFP.pdf.pdf": {
+          "hash": "f1865bcc69a9ca1878ccf554b06853ef511179eab35439a92cce2056f7cfb728",
+          "title": "Resolución de 26 de mayo de 2021, de la Secretaría de Estado de Política Territorial y Función Pública, por la que se convocan procesos selectivos para ingreso, acceso y estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+          "url": "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/Resolucion26mayo2021SEPTFP.pdf.pdf"
+        },
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/reportREGLARODRIGUEZRmodifRdestinos.pdf.pdf": {
+          "hash": "d0c6bcc847a9883d52ed86bdcb5541120f866bbde236705a206d61cdcdd00fa3",
+          "title": "Resolución de 23 de abril de 2025 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+          "url": "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/reportREGLARODRIGUEZRmodifRdestinos.pdf.pdf"
+        },
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/reportRUIZSALASRmodifRaprobados.pdf.pdf": {
+          "hash": "0b1221ba730f1ac79237b1c796ca7cb980e2ab52d3df0c93c658ce0af34e0276",
+          "title": "Resolución de 30 de abril de 2025 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+          "url": "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/reportRUIZSALASRmodifRaprobados.pdf.pdf"
+        }
+      },
+      "errors": 0,
+      "initialized": true,
+      "last_check": "01/12/2026 18:06:14",
+      "last_success": "01/12/2026 18:06:14",
+      "links": {
+        "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202023).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/1%20R.%2020-01-2023%20convocatoria.pdf": "Resolución de 20 de enero de 2023, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso, el acceso y para la estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/1%20R.%20conv.%2020-1-23.pdf": "Resolución de 20 de enero de 2023, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso, el acceso y para la estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/11%20report_ALGABA%20BERM%C3%9ADEZ_R.%20retroacc%20nombramto%20y%20efectos.pdf": "Resolución de 23 de marzo de 2026 dictada en ejecución de sentencia",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/15%20report_NOGUERA%20GARC%C3%8DA_Resoluc%20en%20ejecuc%20resoluc.pdf": "Resolución de 3 de julio de 2026 dictada en ejecución de Resolución de la Secretaría de Estado de Función Pública",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/17%20report_GALINDO%20LUQUE_Resoluc%20en%20ejecuc%20resoluc.pdf": "Resolución de 8 de octubre de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de Resolución de la Secretaría de Estado de Función Pública.",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/2%20report_SABOU_Resoluc%20en%20ejecuc%20resoluc.pdf": "Resolución de 25 de junio de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de resolución de la Secretaría de Estado de Función Pública",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/3%20report_GALLARDO%20BAYONA_R.%20modificac%20R.%20oferta%20destinos.pdf": "Resolución de 4 de mayo de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/33%20report_G%C3%93MEZ%20P%C3%89REZ_R.%20modificac%20R.%20nombramto.pdf": "Resolución de 8 de octubre de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/BOE-A-2020-8872.pdf": "Resolución de 30 de julio de 2020, de la Secretaría General de Función Pública, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Sistemas y Tecnologías de la Información de la Administración del Estado.",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/BOE-A-2021-8892.pdf": "Resolución de 26 de mayo de 2021, de la Secretaría de Estado de Política Territorial y Función Pública, por la que se convocan procesos selectivos para ingreso, acceso y estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/Convocatoria%209-7-24.pdf": "Resolución de 9 de julio de 2024, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_APELL%C3%81NIZ%20CENGOTITABENGOA_R.%20modific.%20R.%20oferta%20destinos%202022.pdf": "Resolución de 12 de octubre de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia.",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_G%C3%93MEZ%20P%C3%89REZ_R.%20modificac.%20R.oferta%20destinos.pdf": "Resolución de 17 de junio de 2026 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_M%C3%89NDEZ%20DOM%C3%8DNGUEZ_R.%20modif%20R.%20aprobados.pdf": "Resolución de 17 de octubre de 2025 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia.",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/ejecuciones-de-sentencias/report_PULIDO%20RIVERA_R.%20modificac%20R.%20destinos.pdf": "Resolución de 10 de abril de 2026 dictada en ejecución de Resolución de la Secretaría de Estado de Función Pública",
+        "https://digital.gob.es/content/dam/sgad/sefp/es/mod/Notainstruccionesofertadestinos11042024.pdf": "Requisitos técnicos para la solicitud de destinos de las personas aspirantes de ingreso libre",
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/Convocatoria.pdf.pdf": "Resolución de 14 de junio de 2019, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para ingreso o acceso a Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/Resolucion26mayo2021SEPTFP.pdf.pdf": "Resolución de 26 de mayo de 2021, de la Secretaría de Estado de Política Territorial y Función Pública, por la que se convocan procesos selectivos para ingreso, acceso y estabilización de empleo temporal en Cuerpos y Escalas de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección",
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/reportREGLARODRIGUEZRmodifRdestinos.pdf.pdf": "Resolución de 23 de abril de 2025 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+        "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/reportRUIZSALASRmodifRaprobados.pdf.pdf": "Resolución de 30 de abril de 2025 de la Secretaría de Estado de Función Pública dictada en ejecución de sentencia",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales": "¡Novedad! Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE -Cupo de reserva de personas con discapacidad-",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/advo-2020--2021-y-2022": "2020-2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/aux-2020--2021-y-2022": "2020-2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/egoa-2020--2021-y-2022": "2022 (concurso)",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/etgoa-2020--2021-y-2022": "2020-2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/gace-2020--2021-y-2022": "2020-2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/gsi-2020--2021-y-2022": "2020-2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/instrucciones-peticion-vacantes-": "Instrucciones para la petición de vacantes",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2020/tais-2020--2021-y-2022": "2020-2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022": "Concurso",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/aux-2020--2021-2022-y-concurso": "Concurso",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/cambio-regimen-juridico": "Cambio de Régimen Jurídico",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/egoa": "Concurso",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/etgoa": "2021-2022-2023-Concurso",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/gace-2021--2022--2023-y-2024": "Concurso",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/gsi-2021--2022---2023--y-2024": "2021-2022-2023-2024",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/tac-2021-2022": "2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/tais-2020--2021-y-2022": "2021-2022-2023-2024",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/tic-2021-2022": "2021-2022",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2022/tac-2021-2022-2023-2024": "2021-2022-2023-2024",
+        "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2022/tic-2021-2022-2023": "2021-2022-2023",
+        "https://www.inap.es/en/material-de-apoyo-para-la-preparacion-de-oposiciones": "INAP Material de apoyo para la preparación de oposiciones",
+        "https://www.inap.es/en/pruebas-selectivas": "INAP Procesos Selección Cuerpos Generales",
+        "https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-software": "Obtener Certificado software"
+      },
+      "pending": [],
+      "text_hash": "450f08367b1c9043417476a7075d752b9c8ad5a01062eb5d16cdbdc6c0e16181"
+    },
+    "inap_c1": {
+      "documents": {
+        "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": {
+          "hash": "c3063f0665554d67fcb9f45a8a4f59dba9bb883e197ad3c3269539927c35bb47",
+          "title": "Resolución de 18 de diciembre de 2025",
+          "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/ADVOLI.pdf": {
+          "hash": "25f2c23eb3045e18c4b0a0013827f7e4e200c0a731015d0c5ea5d8ec1ea2f420",
+          "title": "Normas específicas",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2025-12/ADVOLI.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Cronograma%20CPS%202025_2025_12_19_1.pdf": {
+          "hash": "75dcc8a2eb2b3d18f9cd295c50c7f273e2456848403cf8323cf1602b74e30507",
+          "title": "Nota informativa de la Comisión Permanente de Selección:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Cronograma%20CPS%202025_2025_12_19_1.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Gu%C3%ADa%20para%20la%20inscripci%C3%B3n.pdf": {
+          "hash": "61948aedd3cdbcda74ee479f54808c957dddf4d4030032352e193009ccaa929b",
+          "title": "Guía para la inscripción",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Gu%C3%ADa%20para%20la%20inscripci%C3%B3n.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-ADM-PROVIS-SA-ALF_CRD_V2_CF6I3XAX72_154AB89SD658.pdf": {
+          "hash": "133f1b2d3cd9822afe8ddfec2fce3cfc53e70d25690136ed8c707ce73f406547",
+          "title": "Cupo Norma Común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-ADM-PROVIS-SA-ALF_CRD_V2_CF6I3XAX72_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-ADM-PROVIS-SA-ALF_GEN_D1Q5I9IZZH_154AB89SD658.pdf": {
+          "hash": "b8015f3b0878aaebf60826b912c1da7430a32a13175418c99ae0e11c75cb5fbf",
+          "title": "Acceso General",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-ADM-PROVIS-SA-ALF_GEN_D1Q5I9IZZH_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-Causasdeexclusin_D1984IZTPN_154AB89SD658.pdf": {
+          "hash": "8129af0cd3cac2a3ab3b9bb4857e912c9f59d2f972c8343805f1f16499accda2",
+          "title": "Causas de exclusión",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-Causasdeexclusin_D1984IZTPN_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-EXC-PROVIS-BOE_KWLGD9OSC3_154AB89SD658.pdf": {
+          "hash": "1f2c87694ae0d71476a808fd473aaa5e0bc68117bdcd259ad7e3520c0aaaa5ea",
+          "title": "Listado provisional de excluidos",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-EXC-PROVIS-BOE_KWLGD9OSC3_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/BOE-A-2026-6249.pdf": {
+          "hash": "bda120f870c9daaac2924288ff457d8b24344c3470b9aa4af3a37650eb2962d7",
+          "title": "Resolución de 12 de marzo de 2026 del Instituto Nacional de Administración Pública",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/BOE-A-2026-6249.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/INSTRUCCIONES%20SUBSANACION%20CPS%20OEP%202025.pdf": {
+          "hash": "5c2ac7d93fe7b5e1efe301f37e599777bdc923eb8192da9eb73d72993367e627",
+          "title": "Instrucciones generales para la subsanación",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/INSTRUCCIONES%20SUBSANACION%20CPS%20OEP%202025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/NOTA%20INFORMATIVA%20DE%20LA%20COMISI%C3%93N%20PERMANENTE%20DE%20SELECCI%C3%93N%20RELATIVA%20A%20LA%20PARTICIPACI%C3%93N%20DE%20PERSONAS%20CON%20INCAPACIDAD%20PERMANENTE%20EN%20EL%20TURNO%20DE%20PERSONAS%20CON%20DISCAPACIDAD.pdf": {
+          "hash": "40a0b7c8d541c1b30c683deb505ec02e3224310f0cb99dec75157b877f4f742f",
+          "title": "Nota informativa de la Comisión Permanente de Selección:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/NOTA%20INFORMATIVA%20DE%20LA%20COMISI%C3%93N%20PERMANENTE%20DE%20SELECCI%C3%93N%20RELATIVA%20A%20LA%20PARTICIPACI%C3%93N%20DE%20PERSONAS%20CON%20INCAPACIDAD%20PERMANENTE%20EN%20EL%20TURNO%20DE%20PERSONAS%20CON%20DISCAPACIDAD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/Nota%20informativa%20sobre%20adaptaci%C3%B3n%20tiempo%20y%20medios_0.pdf": {
+          "hash": "26b91b8b03caee9f0de2c4c106915579183b42ff8086a4f582bb49b43de1525d",
+          "title": "Nota informativa sobre adaptación de tiempo y medios",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/Nota%20informativa%20sobre%20adaptaci%C3%B3n%20tiempo%20y%20medios_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_25_Nota%20informativa%20alegaciones_0.pdf": {
+          "hash": "20707679c071fe468acc93ec2bd3cba24a743878bc30cb22e588e634ef21eed7",
+          "title": "Nota informativa sobre la presentación de alegaciones a las plantillas correctoras provisionales.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_25_Nota%20informativa%20alegaciones_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_28_Ampliacinplazoalegaciones_AI278HMNLD_154AB89SD658.pdf": {
+          "hash": "ba18ddc6d3f6bed5ffb37b3e6d2ff52640f2b1e44a18ae7589a50422f382ab92",
+          "title": "Nota informativa sobre la ampliación del plazo de presentación de alegaciones a las plantillas correctoras provisionales",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_28_Ampliacinplazoalegaciones_AI278HMNLD_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/A%20CORU%C3%91A_ADVO-LI_GEN-CRD.pdf": {
+          "hash": "ca48bd93225db63c68be7738f70551705a7376c5ff506b23ca7168338d480d03",
+          "title": "A Coruña",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/A%20CORU%C3%91A_ADVO-LI_GEN-CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADMINISTRATIVO%20GENERAL%20Y%20CRD.pdf": {
+          "hash": "15a53e881e5cbc76325e2512a7ccf02fbd023f0d4d76565462d41b3a6e4f9c86",
+          "title": "Toledo",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADMINISTRATIVO%20GENERAL%20Y%20CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADMO_L_S.C.%20DE%20TENERIFE.pdf": {
+          "hash": "a134356663331d90824fbec7ac490cced104b8abe1df1c0db0b1f387a9abee1c",
+          "title": "Santa Cruz de Tenerife",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADMO_L_S.C.%20DE%20TENERIFE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO%20L%20CANTABRIA.pdf": {
+          "hash": "704ddf551fd5d3f0ecb40dd0e2e32c6f6c054547194adae60dc72dd553454eea",
+          "title": "Cantabria",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO%20L%20CANTABRIA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO%20LI%202025.pdf": {
+          "hash": "7f3353b4d636546192ec2725eff9afffa63a8b6308a23fc8166d25388dc82dba",
+          "title": "Criterios de corrección, valoración y superación.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO%20LI%202025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO-L%20EXENTOS.pdf": {
+          "hash": "7226e293678d46096e866025e45193e0015c3ec7efa6caa49c6230702f9acb21",
+          "title": "Relación de aspirantes",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO-L%20EXENTOS.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO-L_GE_Y_CRD_ALFABETICO_RECTIFICADO.pdf": {
+          "hash": "ef3ccfb824ddca061bbb795ea75ca51cb20c050a4401882f9bf13c6246509324",
+          "title": "Barcelona",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO-L_GE_Y_CRD_ALFABETICO_RECTIFICADO.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVOLI%20Distribuci%C3%B3n%20aulas%20Madrid.pdf": {
+          "hash": "09fd7dde629c386196ed0a835fa3a0a62d615ef47d9b70cbf7c171c900819642",
+          "title": "Madrid",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVOLI%20Distribuci%C3%B3n%20aulas%20Madrid.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_ACCESO%20LIBRE_MELILLA.pdf": {
+          "hash": "c45751aa4aa2766e01296238171f9c25d936e99717152fdbbaedaac53991129b",
+          "title": "Melilla",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_ACCESO%20LIBRE_MELILLA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L-EXC.PDF": {
+          "hash": "bfe6e46721775fe3532c5c30f3fbbc9ded37aaa68e71d346ee99327f5a20f381",
+          "title": "Listado definitivo de excluidos",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L-EXC.PDF"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CEUTA.pdf": {
+          "hash": "7c40195654c7264cb35c0ae66a6721260e2d0b0f1c03dd77816649ea14dabc65",
+          "title": "Ceuta",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CEUTA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CRD_MURCIA.pdf": {
+          "hash": "966b7b288f31f971fc22c05b6871c61633d78bdce9c962bb350f8302145f5684",
+          "title": "Norma común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CRD_MURCIA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CRD_V2.PDF": {
+          "hash": "4a28f22e1cec778afad6fc09c93bcc0413c1c961dcc761aabb2a6b68060d6b48",
+          "title": "Cupo Norma Común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CRD_V2.PDF"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_GEN_V2.pdf": {
+          "hash": "a479c535b7ec489e408a7f194a9371bd82c2eded6f7e476651aa1a906cac965b",
+          "title": "Acceso General",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_GEN_V2.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_GE_MURCIA.pdf": {
+          "hash": "f016c873847ad751b4f8fc65e7fbdcd5c33d366d8e8b0b6c870d14e2590bc18d",
+          "title": "Acceso general",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_GE_MURCIA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_LA%20RIOJA.pdf": {
+          "hash": "20c79ab39c38d42d31409c66f4defd6b454488bc98099363d08a4f30f81e8f2c",
+          "title": "La Rioja",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_LA%20RIOJA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ALAVA%20Aulario%20ADVO_L.pdf": {
+          "hash": "61b900188f75a1ecefe2f72afb792d34560b158b3c299ead1570bfae841954bf",
+          "title": "Álava/Araba",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ALAVA%20Aulario%20ADVO_L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ASTURIAS%2001-ADTVO%20LI.pdf": {
+          "hash": "b6477a442b69bc38012bfa4d27d38f7bf63d9a899ece5f5aaf07dae279eef1d0",
+          "title": "Asturias",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ASTURIAS%2001-ADTVO%20LI.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/BALEARES_ADMVO%20L.pdf": {
+          "hash": "144c58010a4e579256cfdd7aaca24774b7dbeb4af2d3cf8cee4eef30e4dbf35c",
+          "title": "Illes Balears",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/BALEARES_ADMVO%20L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/C1_ADVO_L_ALICANTE.pdf": {
+          "hash": "809519c0101299849f36efe2f8dfb1d06bfb373ee3fe956aa211164cfe136bd1",
+          "title": "Alicante/Alacant",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/C1_ADVO_L_ALICANTE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CORDOBA_ADVO-L.pdf": {
+          "hash": "c9c309103d9cc98abbe65fc7da7233b5dcab13e6efd87afa7177f538e77eaecd",
+          "title": "Córdoba",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CORDOBA_ADVO-L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CROQUIS%20ACCESOS%20A%20AULAS%20EXAMEN%20DE%20PABELLONES%201%20-2-%203%20IES%20UNIVERSIDAD%20LABORAL_0.pdf": {
+          "hash": "6bd81414083ed730473265e4e5e34fe2d91c4d4767b1f611f799b9da49b67267",
+          "title": "Plano acceso IES Universidad Laboral.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CROQUIS%20ACCESOS%20A%20AULAS%20EXAMEN%20DE%20PABELLONES%201%20-2-%203%20IES%20UNIVERSIDAD%20LABORAL_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CUERPO%20GENERAL%20ADMINISTRATIVO%20DE%20LA%20ADMINISTRACION%20DEL%20ESTADO%20TURNO%20LIBRE%20GENERAL%20Y%20CRD_1.pdf": {
+          "hash": "b30c67019e741dc9b2ddf917352d4d7faf120b627e92628485f0c77ec54b7ed7",
+          "title": "Cádiz",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CUERPO%20GENERAL%20ADMINISTRATIVO%20DE%20LA%20ADMINISTRACION%20DEL%20ESTADO%20TURNO%20LIBRE%20GENERAL%20Y%20CRD_1.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-ADVO-L-ModeloA.pdf": {
+          "hash": "ade0907ca958933f6db7784aefc481d97c4ff6c447df6864f7f5d569b71d779e",
+          "title": "Cuestionario modelo A.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-ADVO-L-ModeloA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-ADVO-L-ModeloB.pdf": {
+          "hash": "5c58ecb34a271fe306d7c49df105fc7f2b8a89fd0af79310f4e880a9b74af15a",
+          "title": "Cuestionario modelo B.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-ADVO-L-ModeloB.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Distribucion_ADVO-L_ZARAGOZA.pdf": {
+          "hash": "db9009d45659d993e5d0428d8a12914bb8935caf6b5ff33ccc965fc1c290bd1b",
+          "title": "Zaragoza",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Distribucion_ADVO-L_ZARAGOZA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/FACULTAD_DERECHO_UB_EDIFICIOS_SABADO_23-05-2026_INAP.pdf": {
+          "hash": "990888b732b2d8d116cf2d2b818acfcd581a7ef9209f9c11bcb56a05b3f1e177",
+          "title": "Plano acceso Universidad Barcelona",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/FACULTAD_DERECHO_UB_EDIFICIOS_SABADO_23-05-2026_INAP.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LAS%20PALMAS_ADMINISTRATIVO%20INGRESO%20LIBRE.pdf": {
+          "hash": "6858829c1bfda92304edbef087a7eb7c3b49ccbdb556c074c5933838030d14e7",
+          "title": "Las Palmas GC",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LAS%20PALMAS_ADMINISTRATIVO%20INGRESO%20LIBRE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LISTADO%20INAP%20ADVO-L%20GEN%20Y%20CRD%20-%20GRANADA.pdf": {
+          "hash": "3248ea35fd6382050780503d8a2016a82c253e44d4cdcb7ad2db6c325b5c43c3",
+          "title": "Granada",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LISTADO%20INAP%20ADVO-L%20GEN%20Y%20CRD%20-%20GRANADA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado%20Advo.%20Libre-%20General%20y%20CRD.pdf": {
+          "hash": "1947c84d403cec8763fa9cf53aae5905173ba7208e1064683f710e050de3bbba",
+          "title": "Málaga",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado%20Advo.%20Libre-%20General%20y%20CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/M%C3%81LAGA%20SEDES%20EXAMEN.pdf": {
+          "hash": "18b7b16aeba92032a693975c83be1a7d7ae242d75c054b810bad42a28cf2d426",
+          "title": "Plano acceso",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/M%C3%81LAGA%20SEDES%20EXAMEN.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/NAVARRA_ADVO%20LIBRE.pdf": {
+          "hash": "22cf83d6caf2546a0ca4ae018529da9385f8084feaec8997b5a6c7c9ccb50ec3",
+          "title": "Navarra",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/NAVARRA_ADVO%20LIBRE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Nota%20informativa%20de%20conservaci%C3%B3n%20de%20calificaciones%20y%20exentos%20OEP2025.pdf": {
+          "hash": "b4185f3ccdfaf70b0f9684dfff74e95b41f03ccb8d198d20d17de9c015cd7013",
+          "title": "Nota informativa",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Nota%20informativa%20de%20conservaci%C3%B3n%20de%20calificaciones%20y%20exentos%20OEP2025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20ADVO-L_MODELO%20A.pdf": {
+          "hash": "d0f18b8da7450de2a35ed1353728028554387c8e0501e942792eec164ab4ab89",
+          "title": "Plantilla provisional modelo A.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20ADVO-L_MODELO%20A.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20ADVO-L_MODELO%20B.pdf": {
+          "hash": "163eb300330b894c7a21e7074eb525097b6dd28dbef95903b440660e194527b5",
+          "title": "Plantilla provisional modelo B.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20ADVO-L_MODELO%20B.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Pontevedra%20AD-L.pdf": {
+          "hash": "0e4894d0d70c631200403e45f631c014948e81bba4fd3c3cf5abef6610787f86",
+          "title": "Pontevedra",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Pontevedra%20AD-L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/SEVILLA_ADVO_L.pdf": {
+          "hash": "1d4480b682e1853de00e3a8941070b90f7b6eda38b478083d1b36b8b0970cb1c",
+          "title": "Sevilla",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/SEVILLA_ADVO_L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/TOLEDO_IES%20MARIA%20PACHECO_PLANOS%20ACCESOS_0.pdf": {
+          "hash": "5875f5f6354d02fe85c8e21ad29f45d2197cfab89069af8810b63ffaad0c7cd0",
+          "title": "Plano acceso IES María Pacheco.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/TOLEDO_IES%20MARIA%20PACHECO_PLANOS%20ACCESOS_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/UCL2_VALLADOLID_ADMVO-LI-GE-CRD.pdf": {
+          "hash": "5518d10fd0b2afc66583ac7763574da285a13299d23c03ebc3e7663dcbcc713c",
+          "title": "Valladolid",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/UCL2_VALLADOLID_ADMVO-LI-GE-CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Valencia_DISTR_OPO_ADVO-L.pdf": {
+          "hash": "feb682a7776e4c1aed6ab09aed36234edbed13113e9f215278d666a179d7bfae",
+          "title": "Valencia/València",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Valencia_DISTR_OPO_ADVO-L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/administrativo_libre_Badajoz.pdf": {
+          "hash": "d6065b910fa4f3b78c1fd37a5c020eda7fcbb71759d3512c858cd0c27c9da3d9",
+          "title": "Badajoz",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/administrativo_libre_Badajoz.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/nota%20informativa%20transporte%202026.pdf": {
+          "hash": "797b6eabf0d5d373a214671e8cd39c729584c1b1ef4e9be0a4a0ac474a2aed58",
+          "title": "Nota informativa de acceso a Facultades.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/nota%20informativa%20transporte%202026.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_CORRECCION%20RESOLUCION%20DEFINITIVA%20CPS%20OEP2025.pdf": {
+          "hash": "a7e7c198f8d942bca8b74cdd835eaa83808dd6ef46b92cc9e95d5416ccf5d708",
+          "title": "Resolución del Instituto Nacional de Administración Pública",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_CORRECCION%20RESOLUCION%20DEFINITIVA%20CPS%20OEP2025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20CPS%20%281%29.pdf": {
+          "hash": "d2da4579c048e2c45b13c322921e1c939ead0b935e915c9e9d590a98cacc90cd",
+          "title": "Resolución del Instituto Nacional de Administración Pública",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20CPS%20%281%29.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n%20CPS%20Instrucciones%20desarrollo%20ejercicio.pdf": {
+          "hash": "22bf43787d64b091bf1f429471e82947ad5b1c1313a5b91bfb3ffd62a30a2b7f",
+          "title": "Resolución de la Comisión Permanente de Selección",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n%20CPS%20Instrucciones%20desarrollo%20ejercicio.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n_adaptaciones_CPS_2025.pdf": {
+          "hash": "3dd67d71de78f6a25c89505bb9d287f31abe7ea2a7761c11cfefd9c1313384ef",
+          "title": "Resolución de la Comisión Permanente de Selección",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n_adaptaciones_CPS_2025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-06/2026_05_23_NotainformativaPRESENTADOS_SM6O28WIR9_154AB89SD658.pdf": {
+          "hash": "2f277d33de33ac252b5426faa8d6fd7ef3170da8528eeb625db86c117512da83",
+          "title": "Nota informativa",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-06/2026_05_23_NotainformativaPRESENTADOS_SM6O28WIR9_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/2026_07_27_Notainformativaalegaciones_AM20WK2QMS_154AB89SD658.pdf": {
+          "hash": "87a64b054fb27e9dff31416c288d1f00ad694470b3e1b1ceaa323f8a33fe31b8",
+          "title": "Nota informativa",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/2026_07_27_Notainformativaalegaciones_AM20WK2QMS_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/ASIGNACION_AULAS_correccion_MFMGQVRGSE_154AB89SD658.pdf": {
+          "hash": "fb40020b20a2da9c106b7dca1fb5dfb554b43e7a98e4a6a249927666d44096e4",
+          "title": "Distribución de opositores convocados al llamamiento extraordinario (corrección errores).",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/ASIGNACION_AULAS_correccion_MFMGQVRGSE_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/CronogramaCPS2025_2026_07_27_6BS0SFBILS_154AB89SD658.pdf": {
+          "hash": "32926d8bfaa17c32c592c2e4a22236f97034bf24b4919df8bfeed90f7531f793",
+          "title": "Nota de la Comisión Permanente de Selección",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/CronogramaCPS2025_2026_07_27_6BS0SFBILS_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/Plantilla_respuestas_prov_ADVO-L_ext_U3KUQTVU52_154AB89SD658.pdf": {
+          "hash": "1d478e7812e2d7649dd0c9ad48d83cc70627d1073b631fc2c8bcd0f1d9ff5ae6",
+          "title": "Plantilla provisional de respuestas: llamamiento extraordinario",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/Plantilla_respuestas_prov_ADVO-L_ext_U3KUQTVU52_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/RESOLUCION_EXTRAORDINARIO_correccion_TB9KJELZO1_154AB89SD658.pdf": {
+          "hash": "932389c29176fe6498f120af2a2cd64c511927e281298418738277fe1eb73b77",
+          "title": "Resolución por la que se corrigen errores detectados en la resolución por la que se publica el llamamiento extraordinario.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/RESOLUCION_EXTRAORDINARIO_correccion_TB9KJELZO1_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/cuestionario_ADVO-L_ext_HXVSEPVBLX_154AB89SD658.pdf": {
+          "hash": "ec6005cf47a21a1cc6055514a40629fdc0573b45c9d149e7fc487445dc2f06e8",
+          "title": "Cuestionario: llamamiento extraordinario",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/cuestionario_ADVO-L_ext_HXVSEPVBLX_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/report_RESOLUCION%20CONJUNTA%20EXTRAORDINARIOS.pdf": {
+          "hash": "7ea198a03fb784b86179a26a8c7db599424bc42ba3a52575ebb2f415e5b42d3c",
+          "title": "Resolución por la que se publica el llamamiento extraordinario",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/report_RESOLUCION%20CONJUNTA%20EXTRAORDINARIOS.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/1-ADVO-L-DM-SUP_CRD.pdf": {
+          "hash": "32d620d89315736710502d7777d6f1f59edee6460df395a1ec37f2cef6e18307",
+          "title": "Cupo Norma Común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/1-ADVO-L-DM-SUP_CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/1-ADVO-L-DM-SUP_GEN.pdf": {
+          "hash": "cd6f7c959bd72d6cf8a7a11d5b00ba1ced7e3c9780c39bb7ae0deee3f5372b90",
+          "title": "Acceso General",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/1-ADVO-L-DM-SUP_GEN.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Cronograma%20CPS%202025_2026_09_29.pdf": {
+          "hash": "c2ef770cd9ebc23420b9337e696d3dfca6c5ad1e9106aaf1e5918c80992386f0",
+          "title": "Nota de la Comisión Permanente de Selección:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Cronograma%20CPS%202025_2026_09_29.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Nota%20informativa%20F%C3%B3rmula%20Transformada%20%282%29.pdf": {
+          "hash": "37df77dcce670eb04bb48333fc83f071634a8d1ba793e2fe11efc107919008fb",
+          "title": "Nota informativa:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Nota%20informativa%20F%C3%B3rmula%20Transformada%20%282%29.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/PUNTUACIONES%20MINIMAS%20EJER%20UNICO%20ADVO%20L.pdf": {
+          "hash": "6e29eb55ec806b4f1f64e4ad2ff70210cbe0eb21bba922d849c47d99153d17ba",
+          "title": "Nota informativa puntuaciones mínimas",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/PUNTUACIONES%20MINIMAS%20EJER%20UNICO%20ADVO%20L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L-extraordinario.pdf": {
+          "hash": "dcb4cdc915635c6a6cb5f5fc7c3234b55062782cb644207b28bbddb42d7d1493",
+          "title": "Plantilla definitiva llamamiento extraordinario",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L-extraordinario.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L_MODELO%20A.pdf": {
+          "hash": "55eab425ac6f9a79527855fc01ff9e8842e5651651982f26fb7a413a23ce1fb4",
+          "title": "Plantilla definitiva modelo A",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L_MODELO%20A.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L_MODELO%20B.pdf": {
+          "hash": "07d1cd4b58d868cca5cd0ef92c9bd26158620ed678ae2b20d839001aa4c66a48",
+          "title": "Plantilla definitiva modelo B",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L_MODELO%20B.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20ADVO-L.pdf": {
+          "hash": "b19058d97d444b129f0a4714c42e068fee22777fdb5cdec73bb66381afc709fe",
+          "title": "Resolución por la que se aprueba la relación de opositores que han superado el ejercicio único",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20ADVO-L.pdf"
+        },
+        "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf": {
+          "hash": "3f9fbc1a359b7c9b5f661ee7531292b1e1c227b76492f5c29e70a8970770b071",
+          "title": "Resolución de 27 de octubre de 2026, de la Secretaría de Estado de Función Pública,",
+          "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
+        }
+      },
+      "errors": 0,
+      "initialized": true,
+      "last_check": "01/12/2026 18:05:42",
+      "last_success": "01/12/2026 18:05:42",
+      "links": {
+        "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
+        "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
+        "https://ips.redsara.es/IPSC/secure/buscarConvocatorias?form=L": "Inscripción",
+        "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales": "Volver a Procesos selectivos de cuerpos y escalas generales",
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/ADVOLI.pdf": "Normas específicas",
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Cronograma%20CPS%202025_2025_12_19_1.pdf": "Nota informativa de la Comisión Permanente de Selección:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Gu%C3%ADa%20para%20la%20inscripci%C3%B3n.pdf": "Guía para la inscripción",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-ADM-PROVIS-SA-ALF_CRD_V2_CF6I3XAX72_154AB89SD658.pdf": "Cupo Norma Común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-ADM-PROVIS-SA-ALF_GEN_D1Q5I9IZZH_154AB89SD658.pdf": "Acceso General",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-Causasdeexclusin_D1984IZTPN_154AB89SD658.pdf": "Causas de exclusión",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/ADVO-L-EXC-PROVIS-BOE_KWLGD9OSC3_154AB89SD658.pdf": "Listado provisional de excluidos",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/BOE-A-2026-6249.pdf": "Resolución de 12 de marzo de 2026 del Instituto Nacional de Administración Pública",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/INSTRUCCIONES%20SUBSANACION%20CPS%20OEP%202025.pdf": "Instrucciones generales para la subsanación",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/NOTA%20INFORMATIVA%20DE%20LA%20COMISI%C3%93N%20PERMANENTE%20DE%20SELECCI%C3%93N%20RELATIVA%20A%20LA%20PARTICIPACI%C3%93N%20DE%20PERSONAS%20CON%20INCAPACIDAD%20PERMANENTE%20EN%20EL%20TURNO%20DE%20PERSONAS%20CON%20DISCAPACIDAD.pdf": "Nota informativa de la Comisión Permanente de Selección:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/Nota%20informativa%20sobre%20adaptaci%C3%B3n%20tiempo%20y%20medios_0.pdf": "Nota informativa sobre adaptación de tiempo y medios",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_25_Nota%20informativa%20alegaciones_0.pdf": "Nota informativa sobre la presentación de alegaciones a las plantillas correctoras provisionales.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_28_Ampliacinplazoalegaciones_AI278HMNLD_154AB89SD658.pdf": "Nota informativa sobre la ampliación del plazo de presentación de alegaciones a las plantillas correctoras provisionales",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/A%20CORU%C3%91A_ADVO-LI_GEN-CRD.pdf": "A Coruña",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADMINISTRATIVO%20GENERAL%20Y%20CRD.pdf": "Toledo",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADMO_L_S.C.%20DE%20TENERIFE.pdf": "Santa Cruz de Tenerife",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO%20L%20CANTABRIA.pdf": "Cantabria",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO%20LI%202025.pdf": "Criterios de corrección, valoración y superación.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO-L%20EXENTOS.pdf": "Relación de aspirantes",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO-L_GE_Y_CRD_ALFABETICO_RECTIFICADO.pdf": "Barcelona",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVOLI%20Distribuci%C3%B3n%20aulas%20Madrid.pdf": "Madrid",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_ACCESO%20LIBRE_MELILLA.pdf": "Melilla",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L-EXC.PDF": "Listado definitivo de excluidos",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CEUTA.pdf": "Ceuta",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CRD_MURCIA.pdf": "Norma común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_CRD_V2.PDF": "Cupo Norma Común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_GEN_V2.pdf": "Acceso General",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_GE_MURCIA.pdf": "Acceso general",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ADVO_L_LA%20RIOJA.pdf": "La Rioja",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ALAVA%20Aulario%20ADVO_L.pdf": "Álava/Araba",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ASTURIAS%2001-ADTVO%20LI.pdf": "Asturias",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/BALEARES_ADMVO%20L.pdf": "Illes Balears",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/C1_ADVO_L_ALICANTE.pdf": "Alicante/Alacant",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CORDOBA_ADVO-L.pdf": "Córdoba",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CROQUIS%20ACCESOS%20A%20AULAS%20EXAMEN%20DE%20PABELLONES%201%20-2-%203%20IES%20UNIVERSIDAD%20LABORAL_0.pdf": "Plano acceso IES Universidad Laboral.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CUERPO%20GENERAL%20ADMINISTRATIVO%20DE%20LA%20ADMINISTRACION%20DEL%20ESTADO%20TURNO%20LIBRE%20GENERAL%20Y%20CRD_1.pdf": "Cádiz",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-ADVO-L-ModeloA.pdf": "Cuestionario modelo A.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-ADVO-L-ModeloB.pdf": "Cuestionario modelo B.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Distribucion_ADVO-L_ZARAGOZA.pdf": "Zaragoza",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/FACULTAD_DERECHO_UB_EDIFICIOS_SABADO_23-05-2026_INAP.pdf": "Plano acceso Universidad Barcelona",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LAS%20PALMAS_ADMINISTRATIVO%20INGRESO%20LIBRE.pdf": "Las Palmas GC",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LISTADO%20INAP%20ADVO-L%20GEN%20Y%20CRD%20-%20GRANADA.pdf": "Granada",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado%20Advo.%20Libre-%20General%20y%20CRD.pdf": "Málaga",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/M%C3%81LAGA%20SEDES%20EXAMEN.pdf": "Plano acceso",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/NAVARRA_ADVO%20LIBRE.pdf": "Navarra",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Nota%20informativa%20de%20conservaci%C3%B3n%20de%20calificaciones%20y%20exentos%20OEP2025.pdf": "Nota informativa",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20ADVO-L_MODELO%20A.pdf": "Plantilla provisional modelo A.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Plantilla%20respuestas%20ADVO-L_MODELO%20B.pdf": "Plantilla provisional modelo B.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Pontevedra%20AD-L.pdf": "Pontevedra",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/SEVILLA_ADVO_L.pdf": "Sevilla",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/TOLEDO_IES%20MARIA%20PACHECO_PLANOS%20ACCESOS_0.pdf": "Plano acceso IES María Pacheco.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/UCL2_VALLADOLID_ADMVO-LI-GE-CRD.pdf": "Valladolid",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Valencia_DISTR_OPO_ADVO-L.pdf": "Valencia/València",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/administrativo_libre_Badajoz.pdf": "Badajoz",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/nota%20informativa%20transporte%202026.pdf": "Nota informativa de acceso a Facultades.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_CORRECCION%20RESOLUCION%20DEFINITIVA%20CPS%20OEP2025.pdf": "Resolución del Instituto Nacional de Administración Pública",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20CPS%20%281%29.pdf": "Resolución del Instituto Nacional de Administración Pública",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n%20CPS%20Instrucciones%20desarrollo%20ejercicio.pdf": "Resolución de la Comisión Permanente de Selección",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n_adaptaciones_CPS_2025.pdf": "Resolución de la Comisión Permanente de Selección",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-06/2026_05_23_NotainformativaPRESENTADOS_SM6O28WIR9_154AB89SD658.pdf": "Nota informativa",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/2026_07_27_Notainformativaalegaciones_AM20WK2QMS_154AB89SD658.pdf": "Nota informativa",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/ASIGNACION_AULAS_correccion_MFMGQVRGSE_154AB89SD658.pdf": "Distribución de opositores convocados al llamamiento extraordinario (corrección errores).",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/CronogramaCPS2025_2026_07_27_6BS0SFBILS_154AB89SD658.pdf": "Nota de la Comisión Permanente de Selección",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/Plantilla_respuestas_prov_ADVO-L_ext_U3KUQTVU52_154AB89SD658.pdf": "Plantilla provisional de respuestas: llamamiento extraordinario",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/RESOLUCION_EXTRAORDINARIO_correccion_TB9KJELZO1_154AB89SD658.pdf": "Resolución por la que se corrigen errores detectados en la resolución por la que se publica el llamamiento extraordinario.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/cuestionario_ADVO-L_ext_HXVSEPVBLX_154AB89SD658.pdf": "Cuestionario: llamamiento extraordinario",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/report_RESOLUCION%20CONJUNTA%20EXTRAORDINARIOS.pdf": "Resolución por la que se publica el llamamiento extraordinario",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/1-ADVO-L-DM-SUP_CRD.pdf": "Cupo Norma Común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/1-ADVO-L-DM-SUP_GEN.pdf": "Acceso General",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Cronograma%20CPS%202025_2026_09_29.pdf": "Nota de la Comisión Permanente de Selección:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Nota%20informativa%20F%C3%B3rmula%20Transformada%20%282%29.pdf": "Nota informativa:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/PUNTUACIONES%20MINIMAS%20EJER%20UNICO%20ADVO%20L.pdf": "Nota informativa puntuaciones mínimas",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L-extraordinario.pdf": "Plantilla definitiva llamamiento extraordinario",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L_MODELO%20A.pdf": "Plantilla definitiva modelo A",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L_MODELO%20B.pdf": "Plantilla definitiva modelo B",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20ADVO-L.pdf": "Resolución por la que se aprueba la relación de opositores que han superado el ejercicio único",
+        "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf": "Resolución de 27 de octubre de 2026, de la Secretaría de Estado de Función Pública,"
+      },
+      "pending": [],
+      "text_hash": "ba35eefbf910d33751fa38de88d4043db9489da63d46cb9033507a1404553812"
+    },
+    "inap_c2": {
+      "documents": {
+        "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": {
+          "hash": "c3063f0665554d67fcb9f45a8a4f59dba9bb883e197ad3c3269539927c35bb47",
+          "title": "Resolución de 18 de diciembre de 2025",
+          "url": "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/AUXLI.pdf": {
+          "hash": "8b300db729c5d038925159b5290c4f0a696dcaba9cba669a3f9ad1373fa05bf9",
+          "title": "Normas específicas",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2025-12/AUXLI.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Cronograma%20CPS%202025_2025_12_19_1.pdf": {
+          "hash": "75dcc8a2eb2b3d18f9cd295c50c7f273e2456848403cf8323cf1602b74e30507",
+          "title": "Nota informativa de la Comisión Permanente de Selección:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Cronograma%20CPS%202025_2025_12_19_1.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Gu%C3%ADa%20para%20la%20inscripci%C3%B3n.pdf": {
+          "hash": "61948aedd3cdbcda74ee479f54808c957dddf4d4030032352e193009ccaa929b",
+          "title": "Guía para la inscripción",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Gu%C3%ADa%20para%20la%20inscripci%C3%B3n.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/01-CausasdeexclusinANEXOIAUX-L_D5LMA586I8_154AB89SD658.pdf": {
+          "hash": "258dc5d9aea38046fde80210d73488a1cf52381e67a59c146908b8d3266eacda",
+          "title": "Causas de exclusión",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/01-CausasdeexclusinANEXOIAUX-L_D5LMA586I8_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-ADM-PROVIS-SA-ALF_CRD_V2_6THSIBMSZY_154AB89SD658.pdf": {
+          "hash": "543139baee4b07f81d8fed3c2d4c874792033bd22840cb0f4a618fdd16b155af",
+          "title": "Cupo Norma Común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-ADM-PROVIS-SA-ALF_CRD_V2_6THSIBMSZY_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-ADM-PROVIS-SA-ALF_GEN_QKFZ1MT2S9_154AB89SD658.pdf": {
+          "hash": "643b6141b339ff7f7870f0949b24b6cc95d37bff449cc659fdf39bdf7aa0fa41",
+          "title": "Acceso General",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-ADM-PROVIS-SA-ALF_GEN_QKFZ1MT2S9_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-EXC-PROVIS-BOE_P7HDGALHGX_154AB89SD658.pdf": {
+          "hash": "6c083dd156b8e264996e6b12949802b154fe1ee5b08358713a9101c1683768f5",
+          "title": "Listado provisional de excluidos",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-EXC-PROVIS-BOE_P7HDGALHGX_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/BOE-A-2026-6249.pdf": {
+          "hash": "bda120f870c9daaac2924288ff457d8b24344c3470b9aa4af3a37650eb2962d7",
+          "title": "Resolución de 12 de marzo de 2026 del Instituto Nacional de Administración Pública",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/BOE-A-2026-6249.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/INSTRUCCIONES%20SUBSANACION%20CPS%20OEP%202025.pdf": {
+          "hash": "5c2ac7d93fe7b5e1efe301f37e599777bdc923eb8192da9eb73d72993367e627",
+          "title": "Instrucciones generales para la subsanación",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/INSTRUCCIONES%20SUBSANACION%20CPS%20OEP%202025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/NOTA%20INFORMATIVA%20DE%20LA%20COMISI%C3%93N%20PERMANENTE%20DE%20SELECCI%C3%93N%20RELATIVA%20A%20LA%20PARTICIPACI%C3%93N%20DE%20PERSONAS%20CON%20INCAPACIDAD%20PERMANENTE%20EN%20EL%20TURNO%20DE%20PERSONAS%20CON%20DISCAPACIDAD.pdf": {
+          "hash": "40a0b7c8d541c1b30c683deb505ec02e3224310f0cb99dec75157b877f4f742f",
+          "title": "Nota informativa de la Comisión Permanente de Selección:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/NOTA%20INFORMATIVA%20DE%20LA%20COMISI%C3%93N%20PERMANENTE%20DE%20SELECCI%C3%93N%20RELATIVA%20A%20LA%20PARTICIPACI%C3%93N%20DE%20PERSONAS%20CON%20INCAPACIDAD%20PERMANENTE%20EN%20EL%20TURNO%20DE%20PERSONAS%20CON%20DISCAPACIDAD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/Nota%20informativa%20sobre%20adaptaci%C3%B3n%20tiempo%20y%20medios_0.pdf": {
+          "hash": "26b91b8b03caee9f0de2c4c106915579183b42ff8086a4f582bb49b43de1525d",
+          "title": "Nota informativa sobre adaptación de tiempo y medios",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-03/Nota%20informativa%20sobre%20adaptaci%C3%B3n%20tiempo%20y%20medios_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/00%20PLANOS%20EDIF%20A-%20EDIF%20D%20OPOSICIONES_AZARQUIEL.pdf": {
+          "hash": "47ac8048997445ba17fa242b10c4dce486268218277e99f2e1fa4cb6a3a7d007",
+          "title": "Plano acceso IES Azarquiel",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/00%20PLANOS%20EDIF%20A-%20EDIF%20D%20OPOSICIONES_AZARQUIEL.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_25_Nota%20informativa%20alegaciones_0.pdf": {
+          "hash": "20707679c071fe468acc93ec2bd3cba24a743878bc30cb22e588e634ef21eed7",
+          "title": "Nota informativa sobre la presentación de alegaciones a las plantillas correctoras provisionales.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_25_Nota%20informativa%20alegaciones_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_28_Ampliacinplazoalegaciones_AI278HMNLD_154AB89SD658.pdf": {
+          "hash": "ba18ddc6d3f6bed5ffb37b3e6d2ff52640f2b1e44a18ae7589a50422f382ab92",
+          "title": "Nota informativa sobre la ampliación del plazo de presentación de alegaciones a las plantillas correctoras provisionales",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_28_Ampliacinplazoalegaciones_AI278HMNLD_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/A%20CORU%C3%91A_AUX-LI_GEN-CRD.pdf": {
+          "hash": "25b563308b111693ecf97fc302805fc96ff7e98ae2fa49c1441fee2aea4c811e",
+          "title": "A Coruña",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/A%20CORU%C3%91A_AUX-LI_GEN-CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ALAVA%20Farmacia%20AUX_L.pdf": {
+          "hash": "b39a8804a01bbdebee0f657318e558a6c16dc515c32afb4380d32050fe0d72f8",
+          "title": "Álava/Araba",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ALAVA%20Farmacia%20AUX_L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ASTURIAS%2005_AUX-LI.pdf": {
+          "hash": "9dbdd5a0fd2cf504fd5ba5ee5c61ad1bf430af289e8530ad184410c37781073d",
+          "title": "Asturias",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ASTURIAS%2005_AUX-LI.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20L%20CANTABRIA.pdf": {
+          "hash": "ca2d756659dbb752550408a5261844a4c953ddacd28a03304bb22b52901c88e2",
+          "title": "Cantabria",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20L%20CANTABRIA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20L%20y%20L%20CRD.pdf": {
+          "hash": "198a71525e0d40f064a7a53e5a0c30db88dc0534368244cf09bf15e62262da98",
+          "title": "Toledo",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20L%20y%20L%20CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20LI%202025.pdf": {
+          "hash": "56bbb610148e858e73cc41d11351055f5a29381ca3d11cd0f58cfca361a2471b",
+          "title": "Criterios de corrección, valoración y superación.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20LI%202025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20LIBRE%20NAVARRA%20CORREGIDO.pdf": {
+          "hash": "ecc849bfff43b9d566bdd42999b24bc0d1abc9f1dc4c05f636bcb7ded628037e",
+          "title": "Navarra",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20LIBRE%20NAVARRA%20CORREGIDO.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX-L%20EXENTOS.pdf": {
+          "hash": "93e9aa849a3cd45f2b98831a7a2fc4156bcb73f18d99cee901c05affa58ee66d",
+          "title": "Relación de aspirantes",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX-L%20EXENTOS.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX-L_GE_Y_CRD_ALFABETICO%20BCN.pdf": {
+          "hash": "c9b5da0cc4a2ca847e327b72135ce4b751ab612a7abdc33140591967b6b3f575",
+          "title": "Barcelona",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX-L_GE_Y_CRD_ALFABETICO%20BCN.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUXLI%20Distribuci%C3%B3n%20aulas%20Madrid.pdf": {
+          "hash": "aa2c11f54aabbde6ff568682494e3f6b8a0768b73f357ba7a3e37ee1564f9b81",
+          "title": "Madrid",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUXLI%20Distribuci%C3%B3n%20aulas%20Madrid.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_ACCESO%20LIBRE_MELILLA.pdf": {
+          "hash": "74b10bd1ec2a6a2cd516b6823deb63185f1deb9cd6e2e16e095a6615aa288bee",
+          "title": "Melilla",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_ACCESO%20LIBRE_MELILLA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L-EXC.PDF": {
+          "hash": "58be06f971d5e7e30d60a7c39c6fda5291ecdd3ec6314cc3ca43b9a8b5a0bc13",
+          "title": "Listado definitivo de excluidos",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L-EXC.PDF"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_BALEARES_0.pdf": {
+          "hash": "75ca94640cffe447320d11b01ba9d1581af66ab7baa7b514f4eccad5e2b4a1a8",
+          "title": "Illes Balears",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_BALEARES_0.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CEUTA.pdf": {
+          "hash": "22732ae2b68b1f20057fdd2df40e4a5746e7d48a11ac3923376255c1316a04a7",
+          "title": "Ceuta",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CEUTA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CRD_MURCIA.pdf": {
+          "hash": "3ecca53b7e36ddbf061c1b8d563cc17f1d2102ad51e8ffdae9390d86f3478961",
+          "title": "Norma común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CRD_MURCIA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CRD_V2.PDF": {
+          "hash": "6b2f3dad11b3be7da7ef86445b20422643230d798da2ff1ccd67741810e4d0fd",
+          "title": "Cupo Norma Común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CRD_V2.PDF"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_GEN_V2.pdf": {
+          "hash": "dd2d5f9fbc90e0445ee2561d53194bf4208ddb287694d89c37e61460bd7d557e",
+          "title": "Acceso General",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_GEN_V2.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_GE_MURCIA.pdf": {
+          "hash": "263ffbf2b40a4118520d0920b9ba9de034fccb039054329bd4ef93e006da0ec3",
+          "title": "Acceso general",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_GE_MURCIA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_LA%20RIOJA.pdf": {
+          "hash": "91a15819bc8935c6f0390d5f8a0e45c0464f49da83f62ee79b493797c171280a",
+          "title": "La Rioja",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_LA%20RIOJA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_S.C.%20DE%20TENERIFE.pdf": {
+          "hash": "37a8d3ef213f8051b3c2625f392211ca246bfb4ff9f8b0d58c6d653eac039133",
+          "title": "Santa Cruz de Tenerife",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_S.C.%20DE%20TENERIFE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/C2_AUX_L_ALICANTE.pdf": {
+          "hash": "962c80bbc542a51d404e86f40db4810be183b615bdeb32b3557686a34242bbff",
+          "title": "Alicante/Alacant",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/C2_AUX_L_ALICANTE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CORDOBA_AUX_L.pdf": {
+          "hash": "ef5f4327662216a4786a88b7e079ffa7e7b3387a0967c057106bf6e0ec2254e5",
+          "title": "Córdoba",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CORDOBA_AUX_L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CUERPO%20GENERAL%20AUXILIAR%20DE%20LA%20ADMINISTRACION%20DEL%20ESTADO%20TURNO%20LIBRE%20GENERAL%20Y%20CRD.pdf": {
+          "hash": "8668d64e281848ba0d443d98e6e58701bd7bfbc72100b9c0e3aab277e716dfb0",
+          "title": "Cádiz",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CUERPO%20GENERAL%20AUXILIAR%20DE%20LA%20ADMINISTRACION%20DEL%20ESTADO%20TURNO%20LIBRE%20GENERAL%20Y%20CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20A.pdf": {
+          "hash": "3c0c4d9ccb6c1895a03c1f33f8e231832e822b8a9e29ea7e5124225dba46388d",
+          "title": "Cuestionario modelo A.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20A.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20B.pdf": {
+          "hash": "3c062e66c687c244a4da1b7beb36a55abd7baf5e0cfb967daf32c4b84e625a31",
+          "title": "Cuestionario modelo B.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20B.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Distribucion_AUX-L_ZARAGOZA.pdf": {
+          "hash": "fbc1ce30c64e3ebfd693cae621a54e4c21a644160374a46abca045ab4947e92d",
+          "title": "Zaragoza",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Distribucion_AUX-L_ZARAGOZA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/FACULTAD_DERECHO_UB_EDIFICIOS_SABADO_23-05-2026_INAP.pdf": {
+          "hash": "990888b732b2d8d116cf2d2b818acfcd581a7ef9209f9c11bcb56a05b3f1e177",
+          "title": "Plano acceso Universidad Barcelona",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/FACULTAD_DERECHO_UB_EDIFICIOS_SABADO_23-05-2026_INAP.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LAS%20PALMAS_AUXILIAR%20ADM.%20INGRESO%20LIBRE.pdf": {
+          "hash": "bf98f88d271ae745ebd990ff5da991d4e105a32bd986af2640dceb983aa976d6",
+          "title": "Las Palmas GC",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LAS%20PALMAS_AUXILIAR%20ADM.%20INGRESO%20LIBRE.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado%20INAP%20AUX-L%20GRANADA.pdf": {
+          "hash": "56a918fc142619ac2dc0ca75ea49cdc7423ed3488888b2ce43b506e98311d98c",
+          "title": "Granada",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado%20INAP%20AUX-L%20GRANADA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado_General_AUX_L_GEN_CRD_.pdf": {
+          "hash": "1efda0173578600eb6d57159acb0fe575113c0f28fa1e8f37d58fc6e96bc964d",
+          "title": "Málaga",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado_General_AUX_L_GEN_CRD_.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/M%C3%81LAGA%20SEDES%20EXAMEN.pdf": {
+          "hash": "18b7b16aeba92032a693975c83be1a7d7ae242d75c054b810bad42a28cf2d426",
+          "title": "Plano acceso",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/M%C3%81LAGA%20SEDES%20EXAMEN.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Nota%20informativa%20de%20conservaci%C3%B3n%20de%20calificaciones%20y%20exentos%20OEP2025.pdf": {
+          "hash": "b4185f3ccdfaf70b0f9684dfff74e95b41f03ccb8d198d20d17de9c015cd7013",
+          "title": "Nota informativa",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Nota%20informativa%20de%20conservaci%C3%B3n%20de%20calificaciones%20y%20exentos%20OEP2025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANO%20-%20CAPACIDAD%20AULAS%20Carlos%20III.pdf": {
+          "hash": "b71f5b568e1083f97b51d23c1b502815e6350a315b3e7fb3f25d400889d36540",
+          "title": "Plano acceso IES Carlos III",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANO%20-%20CAPACIDAD%20AULAS%20Carlos%20III.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANTILLA%20RESPUESTAS%20AUX-L-ModeloA.pdf": {
+          "hash": "5f91ea3260143079f62ed7a0092c0831e42ac281ddfd112928a314592ec0213c",
+          "title": "Plantilla provisional modelo A.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANTILLA%20RESPUESTAS%20AUX-L-ModeloA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANTILLA%20RESPUESTAS%20AUX-L-ModeloB.pdf": {
+          "hash": "53d087e0f11601cbb8e07ed164da827631752dbe286a69a08b27ac47febd712f",
+          "title": "Plantilla provisional modelo B.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANTILLA%20RESPUESTAS%20AUX-L-ModeloB.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Pontevedra%20AUX-L.pdf": {
+          "hash": "ed946f31de7d13295b49e3c547ff0bf1c446360a666e2d40cca615a5773a1973",
+          "title": "Pontevedra",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Pontevedra%20AUX-L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/SEVILLA_AUX_L.pdf": {
+          "hash": "fdcd01ab5964908c0a9c8609a92a2ca339a782bfbc1c5a4e9e8736478f4e81c4",
+          "title": "Sevilla",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/SEVILLA_AUX_L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/UCL1-VALLADOLID-AUXILIAR_LI_GEN_CRD.pdf": {
+          "hash": "cb8e15beed8a9837f771d600eef5222d517974749a7042d5c694202e05a3ead0",
+          "title": "Valladolid",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/UCL1-VALLADOLID-AUXILIAR_LI_GEN_CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Valencia_DISTR_OPO_AUX-L.pdf": {
+          "hash": "2f2916dfaf6207de72d6a3dc270345a7eb7bdc2deb182d78c2fe799f6d7fb267",
+          "title": "Valencia/València",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Valencia_DISTR_OPO_AUX-L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/auxiliar_administrativo_Libre_Badajoz_.pdf": {
+          "hash": "43674ffcbd9f254bc648436726e430156bf88a41e58bb91f6295cc3e959f1968",
+          "title": "Badajoz",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/auxiliar_administrativo_Libre_Badajoz_.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/nota%20informativa%20transporte%202026.pdf": {
+          "hash": "797b6eabf0d5d373a214671e8cd39c729584c1b1ef4e9be0a4a0ac474a2aed58",
+          "title": "Nota informativa de acceso a Facultades.",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/nota%20informativa%20transporte%202026.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_CORRECCION%20RESOLUCION%20DEFINITIVA%20CPS%20OEP2025.pdf": {
+          "hash": "a7e7c198f8d942bca8b74cdd835eaa83808dd6ef46b92cc9e95d5416ccf5d708",
+          "title": "Resolución del Instituto Nacional de Administración Pública",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_CORRECCION%20RESOLUCION%20DEFINITIVA%20CPS%20OEP2025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20CPS%20%281%29.pdf": {
+          "hash": "d2da4579c048e2c45b13c322921e1c939ead0b935e915c9e9d590a98cacc90cd",
+          "title": "Resolución del Instituto Nacional de Administración Pública",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20CPS%20%281%29.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n%20CPS%20Instrucciones%20desarrollo%20ejercicio.pdf": {
+          "hash": "22bf43787d64b091bf1f429471e82947ad5b1c1313a5b91bfb3ffd62a30a2b7f",
+          "title": "Resolución de la Comisión Permanente de Selección",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n%20CPS%20Instrucciones%20desarrollo%20ejercicio.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n_adaptaciones_CPS_2025.pdf": {
+          "hash": "3dd67d71de78f6a25c89505bb9d287f31abe7ea2a7761c11cfefd9c1313384ef",
+          "title": "Resolución de la Comisión Permanente de Selección",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n_adaptaciones_CPS_2025.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-06/2026_05_23_NotainformativaPRESENTADOS_SM6O28WIR9_154AB89SD658.pdf": {
+          "hash": "2f277d33de33ac252b5426faa8d6fd7ef3170da8528eeb625db86c117512da83",
+          "title": "Nota informativa",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-06/2026_05_23_NotainformativaPRESENTADOS_SM6O28WIR9_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/CronogramaCPS2025_2026_07_27_6BS0SFBILS_154AB89SD658.pdf": {
+          "hash": "32926d8bfaa17c32c592c2e4a22236f97034bf24b4919df8bfeed90f7531f793",
+          "title": "Nota de la Comisión Permanente de Selección",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/CronogramaCPS2025_2026_07_27_6BS0SFBILS_154AB89SD658.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Cronograma%20CPS%202025_2026_09_29.pdf": {
+          "hash": "c2ef770cd9ebc23420b9337e696d3dfca6c5ad1e9106aaf1e5918c80992386f0",
+          "title": "Nota de la Comisión Permanente de Selección:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Cronograma%20CPS%202025_2026_09_29.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/1-AUX-L-DM-SUP_CRD.pdf": {
+          "hash": "57ca7448eec3381f8036b9279484760a9b7a3f253d18675f44656b6dfdf7f5ce",
+          "title": "Cupo Norma común 13",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/1-AUX-L-DM-SUP_CRD.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/1-AUX-L-DM-SUP_GEN.pdf": {
+          "hash": "e941096f2a50b58cec969f8e02a15731d6ab4231cf4814ea2307bb7fc3c772be",
+          "title": "Acceso General",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/1-AUX-L-DM-SUP_GEN.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/Nota%20informativa%20F%C3%B3rmula%20Transformada%20aux.pdf": {
+          "hash": "fe42454378689cfee9410263caa87721e23ee27c3bfe07a88542c1de287da133",
+          "title": "Nota informativa:",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/Nota%20informativa%20F%C3%B3rmula%20Transformada%20aux.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloA.pdf": {
+          "hash": "006d4ea365e9c58bd5a06aa41ef1218a2f3827d427b06d1de907d29e81f56680",
+          "title": "Plantilla definitiva modelo A",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloA.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloB.pdf": {
+          "hash": "5a3708ee878a9fab29493377e657e795054c3c2faff036cce6614682d6f9719b",
+          "title": "Plantilla definitiva modelo B",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloB.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONES%20MINIMAS%20EJER%20UNICO%20AUX%20L.pdf": {
+          "hash": "1bf14c50664b945ae353a874814e1d56474ed381341e4f29064e167d16b09da0",
+          "title": "Nota informativa puntuaciones mínimas",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONES%20MINIMAS%20EJER%20UNICO%20AUX%20L.pdf"
+        },
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf": {
+          "hash": "ce5e2bb57dfd21d42230017fb8491bbce93f3450838be12174ef4f36655716bd",
+          "title": "Resolución por la que se aprueba la relación de opositores que han superado el ejercicio único",
+          "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
+        }
+      },
+      "errors": 0,
+      "initialized": true,
+      "last_check": "01/12/2026 18:06:05",
+      "last_success": "01/12/2026 18:06:05",
+      "links": {
+        "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
+        "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
+        "https://ips.redsara.es/IPSC/secure/buscarConvocatorias": "Inscripción",
+        "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales": "Volver a Procesos selectivos de cuerpos y escalas generales",
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/AUXLI.pdf": "Normas específicas",
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Cronograma%20CPS%202025_2025_12_19_1.pdf": "Nota informativa de la Comisión Permanente de Selección:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2025-12/Gu%C3%ADa%20para%20la%20inscripci%C3%B3n.pdf": "Guía para la inscripción",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/01-CausasdeexclusinANEXOIAUX-L_D5LMA586I8_154AB89SD658.pdf": "Causas de exclusión",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-ADM-PROVIS-SA-ALF_CRD_V2_6THSIBMSZY_154AB89SD658.pdf": "Cupo Norma Común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-ADM-PROVIS-SA-ALF_GEN_QKFZ1MT2S9_154AB89SD658.pdf": "Acceso General",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/AUX-L-EXC-PROVIS-BOE_P7HDGALHGX_154AB89SD658.pdf": "Listado provisional de excluidos",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/BOE-A-2026-6249.pdf": "Resolución de 12 de marzo de 2026 del Instituto Nacional de Administración Pública",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/INSTRUCCIONES%20SUBSANACION%20CPS%20OEP%202025.pdf": "Instrucciones generales para la subsanación",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/NOTA%20INFORMATIVA%20DE%20LA%20COMISI%C3%93N%20PERMANENTE%20DE%20SELECCI%C3%93N%20RELATIVA%20A%20LA%20PARTICIPACI%C3%93N%20DE%20PERSONAS%20CON%20INCAPACIDAD%20PERMANENTE%20EN%20EL%20TURNO%20DE%20PERSONAS%20CON%20DISCAPACIDAD.pdf": "Nota informativa de la Comisión Permanente de Selección:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-03/Nota%20informativa%20sobre%20adaptaci%C3%B3n%20tiempo%20y%20medios_0.pdf": "Nota informativa sobre adaptación de tiempo y medios",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/00%20PLANOS%20EDIF%20A-%20EDIF%20D%20OPOSICIONES_AZARQUIEL.pdf": "Plano acceso IES Azarquiel",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_25_Nota%20informativa%20alegaciones_0.pdf": "Nota informativa sobre la presentación de alegaciones a las plantillas correctoras provisionales.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/2026_05_28_Ampliacinplazoalegaciones_AI278HMNLD_154AB89SD658.pdf": "Nota informativa sobre la ampliación del plazo de presentación de alegaciones a las plantillas correctoras provisionales",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/A%20CORU%C3%91A_AUX-LI_GEN-CRD.pdf": "A Coruña",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ALAVA%20Farmacia%20AUX_L.pdf": "Álava/Araba",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/ASTURIAS%2005_AUX-LI.pdf": "Asturias",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20L%20CANTABRIA.pdf": "Cantabria",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20L%20y%20L%20CRD.pdf": "Toledo",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20LI%202025.pdf": "Criterios de corrección, valoración y superación.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX%20LIBRE%20NAVARRA%20CORREGIDO.pdf": "Navarra",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX-L%20EXENTOS.pdf": "Relación de aspirantes",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX-L_GE_Y_CRD_ALFABETICO%20BCN.pdf": "Barcelona",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUXLI%20Distribuci%C3%B3n%20aulas%20Madrid.pdf": "Madrid",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_ACCESO%20LIBRE_MELILLA.pdf": "Melilla",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L-EXC.PDF": "Listado definitivo de excluidos",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_BALEARES_0.pdf": "Illes Balears",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CEUTA.pdf": "Ceuta",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CRD_MURCIA.pdf": "Norma común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_CRD_V2.PDF": "Cupo Norma Común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_GEN_V2.pdf": "Acceso General",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_GE_MURCIA.pdf": "Acceso general",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_LA%20RIOJA.pdf": "La Rioja",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/AUX_L_S.C.%20DE%20TENERIFE.pdf": "Santa Cruz de Tenerife",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/C2_AUX_L_ALICANTE.pdf": "Alicante/Alacant",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CORDOBA_AUX_L.pdf": "Córdoba",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/CUERPO%20GENERAL%20AUXILIAR%20DE%20LA%20ADMINISTRACION%20DEL%20ESTADO%20TURNO%20LIBRE%20GENERAL%20Y%20CRD.pdf": "Cádiz",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20A.pdf": "Cuestionario modelo A.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20AUX-L%20MODELO%20B.pdf": "Cuestionario modelo B.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Distribucion_AUX-L_ZARAGOZA.pdf": "Zaragoza",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/FACULTAD_DERECHO_UB_EDIFICIOS_SABADO_23-05-2026_INAP.pdf": "Plano acceso Universidad Barcelona",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/LAS%20PALMAS_AUXILIAR%20ADM.%20INGRESO%20LIBRE.pdf": "Las Palmas GC",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado%20INAP%20AUX-L%20GRANADA.pdf": "Granada",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Listado_General_AUX_L_GEN_CRD_.pdf": "Málaga",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/M%C3%81LAGA%20SEDES%20EXAMEN.pdf": "Plano acceso",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Nota%20informativa%20de%20conservaci%C3%B3n%20de%20calificaciones%20y%20exentos%20OEP2025.pdf": "Nota informativa",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANO%20-%20CAPACIDAD%20AULAS%20Carlos%20III.pdf": "Plano acceso IES Carlos III",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANTILLA%20RESPUESTAS%20AUX-L-ModeloA.pdf": "Plantilla provisional modelo A.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/PLANTILLA%20RESPUESTAS%20AUX-L-ModeloB.pdf": "Plantilla provisional modelo B.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Pontevedra%20AUX-L.pdf": "Pontevedra",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/SEVILLA_AUX_L.pdf": "Sevilla",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/UCL1-VALLADOLID-AUXILIAR_LI_GEN_CRD.pdf": "Valladolid",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Valencia_DISTR_OPO_AUX-L.pdf": "Valencia/València",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/auxiliar_administrativo_Libre_Badajoz_.pdf": "Badajoz",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/nota%20informativa%20transporte%202026.pdf": "Nota informativa de acceso a Facultades.",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_CORRECCION%20RESOLUCION%20DEFINITIVA%20CPS%20OEP2025.pdf": "Resolución del Instituto Nacional de Administración Pública",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20CPS%20%281%29.pdf": "Resolución del Instituto Nacional de Administración Pública",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n%20CPS%20Instrucciones%20desarrollo%20ejercicio.pdf": "Resolución de la Comisión Permanente de Selección",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-05/report_Resoluci%C3%B3n_adaptaciones_CPS_2025.pdf": "Resolución de la Comisión Permanente de Selección",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-06/2026_05_23_NotainformativaPRESENTADOS_SM6O28WIR9_154AB89SD658.pdf": "Nota informativa",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-07/CronogramaCPS2025_2026_07_27_6BS0SFBILS_154AB89SD658.pdf": "Nota de la Comisión Permanente de Selección",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Cronograma%20CPS%202025_2026_09_29.pdf": "Nota de la Comisión Permanente de Selección:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/1-AUX-L-DM-SUP_CRD.pdf": "Cupo Norma común 13",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/1-AUX-L-DM-SUP_GEN.pdf": "Acceso General",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/Nota%20informativa%20F%C3%B3rmula%20Transformada%20aux.pdf": "Nota informativa:",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloA.pdf": "Plantilla definitiva modelo A",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA%20RESPUESTAS%20DEFINITIVA%20AUX-L-ModeloB.pdf": "Plantilla definitiva modelo B",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONES%20MINIMAS%20EJER%20UNICO%20AUX%20L.pdf": "Nota informativa puntuaciones mínimas",
+        "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf": "Resolución por la que se aprueba la relación de opositores que han superado el ejercicio único"
+      },
+      "pending": [],
+      "text_hash": "082da8f3ae96ca3c16480b1fd657b740428fad6e3b5940753ec51be8afb88d8c"
+    }
+  },
+  "version": 1
+}
