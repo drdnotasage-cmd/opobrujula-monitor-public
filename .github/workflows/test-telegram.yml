@@ -1,0 +1,83 @@
+name: Prueba Telegram
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          pip install -r requirements.txt
+          pip install reportlab
+
+      - name: Probar mensajes y PDF
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_DESTINATIONS: ${{ secrets.TELEGRAM_DESTINATIONS }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          from reportlab.pdfgen import canvas
+          from notificador import TelegramNotifier
+
+          try:
+              destinos = json.loads(
+                  os.environ["TELEGRAM_DESTINATIONS"]
+              )
+
+              telegram = TelegramNotifier()
+
+              archivo = "Prueba_OpoBrujula.pdf"
+
+              pdf = canvas.Canvas(archivo)
+              pdf.setFont("Helvetica-Bold", 20)
+              pdf.drawString(50, 780, "OpoBrujula Monitor")
+              pdf.setFont("Helvetica", 12)
+              pdf.drawString(50, 740, "Prueba de envio de documentos.")
+              pdf.drawString(50, 720, "Este archivo no es una publicacion oficial.")
+              pdf.save()
+
+              for alias in ("publicaciones", "administracion"):
+                  destino = destinos[alias]
+
+                  telegram.send_message(
+                      destino["chat_id"],
+                      "🧭 OPOBRÚJULA MONITOR\n\n"
+                      "✅ Prueba de conexión correcta.\n\n"
+                      "Este mensaje es una prueba del sistema.",
+                      destino.get("thread_id")
+                  )
+
+                  print(f"Mensaje enviado: {alias}")
+
+                  telegram.send_document(
+                      destino["chat_id"],
+                      archivo,
+                      caption="📄 PDF de prueba - OpoBrújula Monitor",
+                      thread_id=destino.get("thread_id")
+                  )
+
+                  print(f"PDF enviado: {alias}")
+
+              print("TODAS LAS PRUEBAS COMPLETADAS")
+
+          except Exception as error:
+              print(f"Error en la prueba: {type(error).__name__}")
+              raise SystemExit(1) from None
+          PY
