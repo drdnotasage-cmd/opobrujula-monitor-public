@@ -18,6 +18,9 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -43,7 +46,27 @@ jobs:
 
           if git diff --cached --quiet; then
             echo "Sin cambios en el estado"
-          else
-            git commit -m "Actualizar estado del monitor"
-            git push
+            exit 0
           fi
+
+          git commit -m "Actualizar estado del monitor"
+
+          for intento in 1 2 3; do
+            echo "Intento de sincronizacion $intento"
+
+            if ! git pull --rebase origin main; then
+              git rebase --abort || true
+              echo "Conflicto de archivos. Se cancela para proteger los datos."
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Estado guardado correctamente"
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          echo "No se pudo guardar el estado"
+          exit 1
