@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+downloads/
+temp/
+*.tmp
+*.log
+secrets.json
