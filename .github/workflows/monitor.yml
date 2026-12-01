@@ -2,6 +2,8 @@ name: OpoBrujula Monitor
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '2-57/5 * * * *'
 
 permissions:
   contents: write
@@ -40,6 +42,7 @@ jobs:
           git config user.name "OpoBrujula Monitor"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add state.json
+
           if git diff --cached --quiet; then
             echo "Sin cambios en el estado"
           else
