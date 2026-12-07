@@ -857,6 +857,15 @@ def main():
         len(monitors)
     )
 
+    # Ampliacion DGFP: conservar los enlaces de la consulta anterior.
+    if config.get("discovery_administrativo", {}).get("enabled"):
+        try:
+            from descubrimiento import seed
+            seed(config, state)
+        except Exception as error:
+            failures += 1
+            log.error("Error preparando descubrimiento DGFP: %s", type(error).__name__)
+
     for monitor in monitors:
 
         detector = None
@@ -897,6 +906,21 @@ def main():
         finally:
             if detector is not None:
                 detector.session.close()
+
+    # Ampliacion DGFP: seguir las paginas nuevas sin alterar los monitores originales.
+    if config.get("discovery_administrativo", {}).get("enabled"):
+        try:
+            from descubrimiento import run
+            failures += run(
+                config, state, telegram,
+                create_detector=create_detector,
+                scan_monitor=scan_monitor,
+                report_error=report_error,
+                save_state=save_state
+            )
+        except Exception as error:
+            failures += 1
+            log.error("Error en descubrimiento DGFP: %s", type(error).__name__)
 
     save_state(state)
 

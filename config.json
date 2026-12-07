@@ -118,6 +118,24 @@
           "destination": "publicaciones"
         }
       ]
+    },
+    {
+      "id": "funcion_publica_destinos_c1",
+      "name": "Función Pública - Destinos Administrativo C1 AGE",
+      "type": "web",
+      "enabled": true,
+      "url": "https://digital.gob.es/funcion-publica/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022",
+      "selector": "main",
+      "destinations": [
+        {
+          "destination": "publicaciones"
+        }
+      ]
     }
-  ]
+  ],
+  "discovery_administrativo": {
+    "enabled": true,
+    "max_pages_per_run": 20,
+    "soft_budget_seconds": 90
+  }
 }
