@@ -24,7 +24,6 @@ jobs:
         run: |
           pip install -r requirements.txt
           pip install reportlab
-
       - name: Probar mensajes y PDF
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -38,32 +37,15 @@ jobs:
           from reportlab.pdfgen import canvas
           from notificador import TelegramNotifier
 
-          token = os.environ.get(
-              "TELEGRAM_BOT_TOKEN", ""
-          ).strip()
-
-          destinos_raw = os.environ.get(
-              "TELEGRAM_DESTINATIONS", ""
-          ).strip()
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          destinos_raw = os.environ.get("TELEGRAM_DESTINATIONS", "").strip()
 
           def ocultar(texto):
               texto = str(texto)
-
               if token:
                   texto = texto.replace(token, "[TOKEN OCULTO]")
-
-              texto = re.sub(
-                  r"\d{5,}:[A-Za-z0-9_-]+",
-                  "[TOKEN OCULTO]",
-                  texto
-              )
-
-              texto = re.sub(
-                  r"-?\d{5,}",
-                  "[ID OCULTO]",
-                  texto
-              )
-
+              texto = re.sub(r"\d{5,}:[A-Za-z0-9_-]+", "[TOKEN OCULTO]", texto)
+              texto = re.sub(r"-?\d{5,}", "[ID OCULTO]", texto)
               return texto
 
           def mostrar_error(error):
@@ -73,213 +55,107 @@ jobs:
           print("=" * 50)
           print("OPOBRUJULA MONITOR - PRUEBA TELEGRAM")
           print("=" * 50)
-
-          # 1. Comprobar secretos
-
           if not token:
               print("ERROR: Falta TELEGRAM_BOT_TOKEN")
               raise SystemExit(1)
-
           print("OK: TELEGRAM_BOT_TOKEN configurado")
-
           if not destinos_raw:
               print("ERROR: Falta TELEGRAM_DESTINATIONS")
               raise SystemExit(1)
-
           print("OK: TELEGRAM_DESTINATIONS configurado")
-
           try:
               destinos = json.loads(destinos_raw)
-
               if not isinstance(destinos, dict):
                   raise ValueError("Se esperaba un objeto JSON")
-
           except Exception:
               print("ERROR: TELEGRAM_DESTINATIONS no es un JSON valido")
               raise SystemExit(1) from None
-
           print("OK: JSON de destinos valido")
-
-          # 2. Comprobar token mediante getMe
-
           print("\nCOMPROBANDO TOKEN DEL BOT")
-
           try:
-              respuesta = requests.get(
-                  f"https://api.telegram.org/bot{token}/getMe",
-                  timeout=20
-              )
-
+              respuesta = requests.get(f"https://api.telegram.org/bot{token}/getMe", timeout=20)
               resultado = respuesta.json()
-
               if not resultado.get("ok"):
                   print(f"HTTP: {respuesta.status_code}")
-                  print(
-                      "Telegram: "
-                      + ocultar(
-                          resultado.get(
-                              "description",
-                              "Error desconocido"
-                          )
-                      )
-                  )
+                  print("Telegram: " + ocultar(resultado.get("description", "Error desconocido")))
                   raise SystemExit(1)
-
               print("OK: Token valido")
               print("OK: Conexion con Telegram correcta")
-
           except Exception as error:
               mostrar_error(error)
               raise SystemExit(1) from None
-
           telegram = TelegramNotifier()
-
-          # 3. Crear PDF de prueba
-
           archivo = "Prueba_OpoBrujula.pdf"
-
           pdf = canvas.Canvas(archivo)
-
           pdf.setTitle("OpoBrujula Monitor - Prueba")
           pdf.setFont("Helvetica-Bold", 20)
           pdf.drawString(50, 780, "OpoBrujula Monitor")
-
           pdf.setFont("Helvetica", 12)
-          pdf.drawString(
-              50, 740,
-              "Prueba de envio de documentos."
-          )
-          pdf.drawString(
-              50, 720,
-              "Conexion automatica mediante GitHub Actions."
-          )
-          pdf.drawString(
-              50, 700,
-              "Este archivo no es una publicacion oficial."
-          )
-
+          pdf.drawString(50, 740, "Prueba de envio de documentos.")
+          pdf.drawString(50, 720, "Conexion automatica mediante GitHub Actions.")
+          pdf.drawString(50, 700, "Este archivo no es una publicacion oficial.")
           pdf.save()
-
           print("OK: PDF de prueba generado")
-
-          # 4. Probar todos los destinos
-
           errores = 0
           mensajes_enviados = 0
           archivos_enviados = 0
-
-          for alias in ("publicaciones", "administracion"):
-
+          for alias in ("publicaciones", "administracion", "publicaciones_2"):
               print("\n" + "=" * 50)
               print(f"PROBANDO DESTINO: {alias}")
               print("=" * 50)
-
               destino = destinos.get(alias)
-
               if not isinstance(destino, dict):
                   print("ERROR: Destino no configurado correctamente")
                   errores += 1
                   continue
-
               chat_id = destino.get("chat_id")
               thread_id = destino.get("thread_id")
-
               if not chat_id:
                   print("ERROR: CHAT_ID no configurado")
                   errores += 1
                   continue
-
               print("OK: CHAT_ID configurado")
-
               if thread_id is None:
                   print("Sala: General o grupo sin temas")
               else:
                   print("Sala: Tema especifico configurado")
-
-              # Comprobar acceso al grupo
-
               try:
-                  respuesta = requests.post(
-                      f"https://api.telegram.org/bot{token}/getChat",
-                      data={"chat_id": str(chat_id)},
-                      timeout=20
-                  )
-
+                  respuesta = requests.post(f"https://api.telegram.org/bot{token}/getChat", data={"chat_id": str(chat_id)}, timeout=20)
                   resultado = respuesta.json()
-
                   if not resultado.get("ok"):
                       print(f"HTTP: {respuesta.status_code}")
-                      print(
-                          "ERROR DE ACCESO: "
-                          + ocultar(
-                              resultado.get(
-                                  "description",
-                                  "Error desconocido"
-                              )
-                          )
-                      )
+                      print("ERROR DE ACCESO: " + ocultar(resultado.get("description", "Error desconocido")))
                       errores += 1
                       continue
-
                   print("OK: El bot tiene acceso al chat")
-
               except Exception as error:
                   mostrar_error(error)
                   errores += 1
                   continue
-
-              # Enviar mensaje de prueba
-
               try:
-                  telegram.send_message(
-                      chat_id,
-                      "🧭 OPOBRÚJULA MONITOR\n\n"
-                      "✅ Prueba de conexión correcta.\n\n"
-                      "Este mensaje es una prueba del sistema.",
-                      thread_id=thread_id
-                  )
-
+                  telegram.send_message(chat_id, "🧭 OPOBRÚJULA MONITOR\n\n" "✅ Prueba de conexión correcta.\n\n" "Este mensaje es una prueba del sistema.", thread_id=thread_id)
                   mensajes_enviados += 1
                   print("OK: Mensaje enviado correctamente")
-
               except Exception as error:
                   print("ERROR AL ENVIAR MENSAJE")
                   mostrar_error(error)
                   errores += 1
-
-              # Enviar PDF de prueba
-
               try:
-                  telegram.send_document(
-                      chat_id,
-                      archivo,
-                      caption=(
-                          "📄 PDF de prueba - OpoBrújula Monitor"
-                      ),
-                      thread_id=thread_id
-                  )
-
+                  telegram.send_document(chat_id, archivo, caption="📄 PDF de prueba - OpoBrújula Monitor", thread_id=thread_id)
                   archivos_enviados += 1
                   print("OK: PDF enviado correctamente")
-
               except Exception as error:
                   print("ERROR AL ENVIAR PDF")
                   mostrar_error(error)
                   errores += 1
-
-          # 5. Resultado final
-
           print("\n" + "=" * 50)
           print("RESULTADO FINAL")
           print("=" * 50)
-
-          print(f"Mensajes enviados: {mensajes_enviados}/2")
-          print(f"Archivos enviados: {archivos_enviados}/2")
+          print(f"Mensajes enviados: {mensajes_enviados}/3")
+          print(f"Archivos enviados: {archivos_enviados}/3")
           print(f"Errores detectados: {errores}")
-
           if errores:
               print("PRUEBA FINALIZADA CON ERRORES")
               raise SystemExit(1)
-
           print("TODAS LAS PRUEBAS COMPLETADAS CORRECTAMENTE")
           PY
