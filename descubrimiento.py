@@ -142,7 +142,7 @@ def run(config, state, telegram, *, create_detector, scan_monitor, report_error,
         monitor = {'id': 'dgfp_auto_' + hashlib.sha256(url.encode()).hexdigest()[:20],
                    'name': 'Función Pública - Administrativo AGE (descubrimiento)',
                    'url': url, 'type': 'web', 'selector': 'main',
-                   'destinations': [{'destination': 'publicaciones'}],
+                   'destinations': opts.get('destinations', [{'destination': 'publicaciones'}]),
                    'settings': {'notify_on_first_run': not entry.get('historical', False),
                                 'request_timeout': 12, 'max_retries': 1}}
         detector = None

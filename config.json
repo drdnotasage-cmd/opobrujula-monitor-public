@@ -29,6 +29,9 @@
       "destinations": [
         {
           "destination": "publicaciones"
+        },
+        {
+          "destination": "publicaciones_2"
         }
       ],
       "document_url_patterns": [
@@ -46,6 +49,9 @@
       "destinations": [
         {
           "destination": "publicaciones"
+        },
+        {
+          "destination": "publicaciones_2"
         }
       ],
       "document_url_patterns": [
@@ -63,6 +69,9 @@
       "destinations": [
         {
           "destination": "publicaciones"
+        },
+        {
+          "destination": "publicaciones_2"
         }
       ]
     },
@@ -116,6 +125,9 @@
       "destinations": [
         {
           "destination": "publicaciones"
+        },
+        {
+          "destination": "publicaciones_2"
         }
       ]
     },
@@ -129,6 +141,9 @@
       "destinations": [
         {
           "destination": "publicaciones"
+        },
+        {
+          "destination": "publicaciones_2"
         }
       ]
     }
@@ -136,6 +151,14 @@
   "discovery_administrativo": {
     "enabled": true,
     "max_pages_per_run": 20,
-    "soft_budget_seconds": 90
+    "soft_budget_seconds": 90,
+    "destinations": [
+      {
+        "destination": "publicaciones"
+      },
+      {
+        "destination": "publicaciones_2"
+      }
+    ]
   }
 }
