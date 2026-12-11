@@ -34,8 +34,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "11/12/2026 10:43:21",
-      "last_success": "11/12/2026 10:43:21",
+      "last_check": "11/12/2026 10:48:12",
+      "last_success": "11/12/2026 10:48:12",
       "links": {},
       "pending": [],
       "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -160,8 +160,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "11/12/2026 10:43:20",
-      "last_success": "11/12/2026 10:43:20",
+      "last_check": "11/12/2026 10:48:11",
+      "last_success": "11/12/2026 10:48:11",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -286,6 +286,11 @@
           "title": "Resolución de oferta de destinos",
           "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/advo-pi/report_Resoluci%C3%B3n%20Oferta%20Destinos%20c1%20pi%202025%20%20(1).pdf"
         },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/Anexo%20I_Personas%20aspirantes%20excluidas.pdf": {
+          "hash": "71e49fe590f2188e2f9e2de5c74813ea187684ee6121d523a7c0c1e834cf2e7f",
+          "title": "Relación de personas aspirantes que no cumplen con alguno de los requisitos establecidos en la convocatoria.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/Anexo%20I_Personas%20aspirantes%20excluidas.pdf"
+        },
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/Cronograma%20orientativo%20actuaciones%20pendientes.pdf": {
           "hash": "05e49e3319230a8861e43687f9734a62befb3285f9166c22a45673ef361faf38",
           "title": "Cronograma orientativo con las fechas de ejecución de las actuaciones pendientes de realizar.",
@@ -300,6 +305,11 @@
           "hash": "a8714ad9d199ce64cb777226eefca8d58ddaa418de506c976f2e3d73efe3a722",
           "title": "Valoración provisional de méritos Cuerpo General Administrativo de la Administración del Estado",
           "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Anexo%20valoraci%C3%B3n%20provisional%20m%C3%A9ritos%20C.%20Gral.%20Administrativo%20Adm.%20Estado.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Resoluci%C3%B3n%20exclusion%20SEFP.pdf": {
+          "hash": "8062d04ac27c2472aef1a4685baf52546d14c7b10e65337d217255d61a77ada1",
+          "title": "Resolución de la Secretaría de Estado de Función Pública, por la que se procede a la exclusión de aspirantes.",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Resoluci%C3%B3n%20exclusion%20SEFP.pdf"
         },
         "https://digital.gob.es/content/dam/sgad/sefp/es/mod/EstabilizacionGENDIS.pdf": {
           "hash": "67c14173c5852b678cc1c58e68811daa925f2d74d1e2d10e296fe6e07f9846b3",
@@ -324,8 +334,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "11/12/2026 10:43:24",
-      "last_success": "11/12/2026 10:43:24",
+      "last_check": "11/12/2026 10:48:15",
+      "last_success": "11/12/2026 10:48:19",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-ADM-DEF-SA-ALF_GEN.pdf": "Relación definitiva de aspirantes admitidos",
@@ -341,9 +351,11 @@
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/advo-pi/ANEXO%20II%20puestos.pdf": "Anexo II de puestos ofertados",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/advo-pi/BOE-A-2026-3821.pdf": "Resolución de 17 de febrero de 2026 de la Secretaría de Estado de Función Pública",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/advo-pi/report_Resoluci%C3%B3n%20Oferta%20Destinos%20c1%20pi%202025%20%20(1).pdf": "Resolución de oferta de destinos",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/Anexo%20I_Personas%20aspirantes%20excluidas.pdf": "Relación de personas aspirantes que no cumplen con alguno de los requisitos establecidos en la convocatoria.",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/Cronograma%20orientativo%20actuaciones%20pendientes.pdf": "Cronograma orientativo con las fechas de ejecución de las actuaciones pendientes de realizar.",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Acuerdo%20Tribunal%20valoraci%C3%B3n%20provisional%20m%C3%A9ritos%20C.%20Gral.%20Administrativo%20Adm.%20Estado.pdf": "Acuerdo de 3 de junio de 2026, por el que se acuerda la valoración provisional de méritos de la fase de concurso",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Anexo%20valoraci%C3%B3n%20provisional%20m%C3%A9ritos%20C.%20Gral.%20Administrativo%20Adm.%20Estado.pdf": "Valoración provisional de méritos Cuerpo General Administrativo de la Administración del Estado",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Resoluci%C3%B3n%20exclusion%20SEFP.pdf": "Resolución de la Secretaría de Estado de Función Pública, por la que se procede a la exclusión de aspirantes.",
         "https://digital.gob.es/content/dam/sgad/sefp/es/mod/EstabilizacionGENDIS.pdf": "BOE 19 de diciembre de 2024",
         "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/ADVO-2020-2021-2022/ADMadmitidosGEN.pdf.pdf": "Relación provisional de aspirantes admitidos. Sistema de acceso general",
         "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/ADVO-2020-2021-2022/BOEResolucionadmitidosexcluidos.pdf": "Resolución de 25 de marzo de 2025, de la Secretaría de Estado de Función Pública, por la que se aprueba la relación provisional de personas admitidas y excluidas",
@@ -354,7 +366,7 @@
         "https://sede.inap.gob.es/es/advopi-2024": "Proceso Selectivo Promoción Interna"
       },
       "pending": [],
-      "text_hash": "3c1d2d22dcd8146666f3c275514c352a2c8de994e2a096c06c79762b6d482b8b"
+      "text_hash": "fab5edcb1b4cc5f29ef48d844c29cdbeb19d76c1b9e56840b01d2e633a20ddbe"
     },
     "inap_c1": {
       "documents": {
@@ -751,8 +763,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "11/12/2026 10:42:54",
-      "last_success": "11/12/2026 10:42:54",
+      "last_check": "11/12/2026 10:47:48",
+      "last_success": "11/12/2026 10:47:48",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
@@ -1194,8 +1206,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "11/12/2026 10:43:18",
-      "last_success": "11/12/2026 10:43:18",
+      "last_check": "11/12/2026 10:48:09",
+      "last_success": "11/12/2026 10:48:09",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
