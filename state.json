@@ -32,11 +32,10 @@
           "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25408.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "12/12/2026 03:32:31",
-      "last_error": "ConnectTimeout",
-      "last_success": "12/12/2026 03:18:04",
+      "last_check": "12/12/2026 03:34:03",
+      "last_success": "12/12/2026 03:34:03",
       "links": {},
       "pending": [],
       "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -161,8 +160,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "12/12/2026 03:30:18",
-      "last_success": "12/12/2026 03:30:18",
+      "last_check": "12/12/2026 03:34:02",
+      "last_success": "12/12/2026 03:34:02",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -335,8 +334,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "12/12/2026 03:32:34",
-      "last_success": "12/12/2026 03:32:34",
+      "last_check": "12/12/2026 03:34:03",
+      "last_success": "12/12/2026 03:34:03",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-ADM-DEF-SA-ALF_GEN.pdf": "Relación definitiva de aspirantes admitidos",
@@ -762,11 +761,10 @@
           "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "12/12/2026 03:27:32",
-      "last_error": "RuntimeError",
-      "last_success": "12/12/2026 03:17:45",
+      "last_check": "12/12/2026 03:33:36",
+      "last_success": "12/12/2026 03:33:36",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
@@ -1206,11 +1204,10 @@
           "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "12/12/2026 03:30:14",
-      "last_error": "RuntimeError",
-      "last_success": "12/12/2026 03:18:03",
+      "last_check": "12/12/2026 03:34:01",
+      "last_success": "12/12/2026 03:34:01",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
