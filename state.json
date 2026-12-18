@@ -34,8 +34,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "18/12/2026 09:24:00",
-      "last_success": "18/12/2026 09:24:00",
+      "last_check": "18/12/2026 09:29:01",
+      "last_success": "18/12/2026 09:29:01",
       "links": {},
       "pending": [],
       "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -160,8 +160,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "18/12/2026 09:23:59",
-      "last_success": "18/12/2026 09:23:59",
+      "last_check": "18/12/2026 09:29:00",
+      "last_success": "18/12/2026 09:29:00",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -220,6 +220,11 @@
           "hash": "69d484935addb549c036e341d1f8292be3d74c8dad6e6e0411a07b441cbca720",
           "title": "BOE 10 de julio de 2024",
           "url": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf"
+        },
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/aux-estabilizacion/report_Correcci%C3%B3n%20errores%20valoraci%C3%B3n%20definitiva%20m%C3%A9ritos%20CGAUX_GENERAL.pdf": {
+          "hash": "fdcc07c41bc08edaac73fe079eb4fe3eeee5438173e7469acf79de33ff632ec2",
+          "title": "Corrección de errores del Anexo de valoración definitiva de méritos del Cuerpo General Auxiliar de la Administración del Estado",
+          "url": "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/aux-estabilizacion/report_Correcci%C3%B3n%20errores%20valoraci%C3%B3n%20definitiva%20m%C3%A9ritos%20CGAUX_GENERAL.pdf"
         },
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-ADM-DEF-SA-ALF_GEN.pdf": {
           "hash": "3d3e5d591733e7bb0616edb32700f711f815f5429ad8de1d7740cf2f2c536175",
@@ -344,10 +349,11 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "18/12/2026 09:24:01",
-      "last_success": "18/12/2026 09:24:01",
+      "last_check": "18/12/2026 09:29:07",
+      "last_success": "18/12/2026 09:29:10",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
+        "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/aux-estabilizacion/report_Correcci%C3%B3n%20errores%20valoraci%C3%B3n%20definitiva%20m%C3%A9ritos%20CGAUX_GENERAL.pdf": "Corrección de errores del Anexo de valoración definitiva de méritos del Cuerpo General Auxiliar de la Administración del Estado",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-ADM-DEF-SA-ALF_GEN.pdf": "Relación definitiva de aspirantes admitidos",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-EXC-DEF-BOE.pdf": "Relación definitiva de aspirantes excluidos",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/report_01.%20RESOLUCION%20DEFINITIVA%20ADMITIDOS%20Y%20EXCLUIDOS%20ESTABILIZACION%20CONCURSO%203PROCESOS.pdf": "Resolución de 16 de junio de 2025, de la Secretaría de Estado de Función Pública, por la que se aprueba la relación definitiva de personas aspirantes admitidas y excluidas",
@@ -378,7 +384,7 @@
         "https://sede.inap.gob.es/es/advopi-2024": "Proceso Selectivo Promoción Interna"
       },
       "pending": [],
-      "text_hash": "23bf74e00410d4d754c8874a9b37fd2e29e48bc3fabac044e1f5bd3d4d4e63d7"
+      "text_hash": "c9ec86c7257e0404405b37f48d7ca96d56ee293ec930b671408ec498338933a9"
     },
     "inap_c1": {
       "documents": {
@@ -775,8 +781,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "18/12/2026 09:23:28",
-      "last_success": "18/12/2026 09:23:28",
+      "last_check": "18/12/2026 09:28:35",
+      "last_success": "18/12/2026 09:28:35",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
@@ -1218,8 +1224,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "18/12/2026 09:23:59",
-      "last_success": "18/12/2026 09:23:59",
+      "last_check": "18/12/2026 09:28:59",
+      "last_success": "18/12/2026 09:28:59",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
