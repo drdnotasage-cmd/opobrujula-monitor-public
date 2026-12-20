@@ -32,9 +32,9 @@
           "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25408.pdf"
         }
       },
-      "errors": 1,
+      "errors": 2,
       "initialized": true,
-      "last_check": "20/12/2026 02:07:22",
+      "last_check": "20/12/2026 02:17:29",
       "last_error": "ConnectTimeout",
       "last_success": "20/12/2026 01:53:13",
       "links": {},
@@ -161,8 +161,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "20/12/2026 02:05:10",
-      "last_success": "20/12/2026 02:05:10",
+      "last_check": "20/12/2026 02:15:17",
+      "last_success": "20/12/2026 02:15:17",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -350,8 +350,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "20/12/2026 02:07:24",
-      "last_success": "20/12/2026 02:07:24",
+      "last_check": "20/12/2026 02:17:29",
+      "last_success": "20/12/2026 02:17:29",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/aux-estabilizacion/report_Correcci%C3%B3n%20errores%20valoraci%C3%B3n%20definitiva%20m%C3%A9ritos%20CGAUX_GENERAL.pdf": "Corrección de errores del Anexo de valoración definitiva de méritos del Cuerpo General Auxiliar de la Administración del Estado",
@@ -780,9 +780,9 @@
           "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
         }
       },
-      "errors": 1,
+      "errors": 2,
       "initialized": true,
-      "last_check": "20/12/2026 02:02:25",
+      "last_check": "20/12/2026 02:12:41",
       "last_error": "RuntimeError",
       "last_success": "20/12/2026 01:52:50",
       "links": {
@@ -1224,9 +1224,9 @@
           "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
         }
       },
-      "errors": 1,
+      "errors": 2,
       "initialized": true,
-      "last_check": "20/12/2026 02:05:08",
+      "last_check": "20/12/2026 02:15:15",
       "last_error": "RuntimeError",
       "last_success": "20/12/2026 01:53:10",
       "links": {
