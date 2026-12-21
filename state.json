@@ -32,11 +32,10 @@
           "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25408.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "21/12/2026 18:02:10",
-      "last_error": "ConnectTimeout",
-      "last_success": "21/12/2026 17:48:11",
+      "last_check": "21/12/2026 18:03:16",
+      "last_success": "21/12/2026 18:03:16",
       "links": {},
       "pending": [],
       "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -161,8 +160,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "21/12/2026 17:59:58",
-      "last_success": "21/12/2026 17:59:58",
+      "last_check": "21/12/2026 18:03:15",
+      "last_success": "21/12/2026 18:03:15",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -641,8 +640,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "21/12/2026 18:02:11",
-      "last_success": "21/12/2026 18:02:11",
+      "last_check": "21/12/2026 18:03:17",
+      "last_success": "21/12/2026 18:03:17",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/aux-estabilizacion/report_Correcci%C3%B3n%20errores%20valoraci%C3%B3n%20definitiva%20m%C3%A9ritos%20CGAUX_GENERAL.pdf": "Corrección de errores del Anexo de valoración definitiva de méritos del Cuerpo General Auxiliar de la Administración del Estado",
@@ -774,7 +773,7 @@
           "Fecha de publicación: 19 de febrero de 2026"
         ],
         "candidate": {
-          "count": 1,
+          "count": 2,
           "hash": "46bb987e9ce2ef03bb725f8bccd09a6bb84f28f148734bfadc172b7bbf2b6988"
         },
         "hash": "e0b1170adcb1369c71b58fa0acccecf02a1f6b3f800f9df448aef8a172e0ffbb",
@@ -1215,11 +1214,10 @@
           "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "21/12/2026 17:57:19",
-      "last_error": "RuntimeError",
-      "last_success": "21/12/2026 17:47:49",
+      "last_check": "21/12/2026 18:02:55",
+      "last_success": "21/12/2026 18:02:55",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
@@ -1876,11 +1874,10 @@
           "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "21/12/2026 17:59:56",
-      "last_error": "RuntimeError",
-      "last_success": "21/12/2026 17:48:09",
+      "last_check": "21/12/2026 18:03:14",
+      "last_success": "21/12/2026 18:03:14",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
