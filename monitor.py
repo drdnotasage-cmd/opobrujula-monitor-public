@@ -388,8 +388,9 @@ def process_pending(
             except Exception as error:
 
                 log.error(
-                    "Error de envio en %s: %s",
+                    "Error de envio en %s | Destino: %s | %s",
                     monitor["id"],
+                    delivery["destination"],
                     type(error).__name__
                 )
 
@@ -413,17 +414,12 @@ def process_pending(
 # CAMBIOS DE TEXTO: COMPARACION Y CONTROL DE VERSIONES
 # ============================================================
 
-# Una version ya vista debe reaparecer de forma estable antes de volver
-# a anunciarse. Las novedades de texto y los enlaces/PDF nuevos no esperan.
-PAGE_VARIANTS_LIMIT = 40
-PAGE_REPEAT_CONFIRMATIONS = 3
-
-
+# Una version de texto ya observada no es una novedad, aunque el servidor
+# la devuelva durante muchas consultas consecutivas. Guardamos sus huellas
+# en state.json; solo los contenidos realmente desconocidos generan aviso.
 def remember_variant(history, value):
-    if value:
-        history[:] = [item for item in history if item != value]
+    if value and value not in history:
         history.append(value)
-        del history[:-PAGE_VARIANTS_LIMIT]
 
 
 def _short_changed_parts(before, after):
@@ -521,28 +517,24 @@ def compare_web_text(memory, current, monitor_id):
         return ""
 
     recent = snapshot.setdefault("recent", [])
-    if signature == snapshot["hash"]:
-        snapshot.pop("candidate", None)
-        snapshot["blocks"] = blocks
-        remember_variant(recent, signature)
-        return ""
-
-    # Una version nueva se anuncia ya en esta consulta. Para una que ya
-    # conocemos, esperamos tres consultas consecutivas (no tres en total).
+    # Migracion compatible con el estado de la version anterior. No borrar
+    # las huellas ya aprendidas ni los avisos pendientes de cada destino.
+    remember_variant(recent, snapshot.get("hash"))
+    snapshot.pop("candidate", None)
     repeated = signature in recent or raw_hash == snapshot.get("legacy_raw")
     if repeated:
-        candidate = snapshot.get("candidate", {})
-        count = candidate.get("count", 0) + 1 if candidate.get("hash") == signature else 1
-        snapshot["candidate"] = {"hash": signature, "count": count}
-        if count < PAGE_REPEAT_CONFIRMATIONS:
-            log.info("%s | Version de texto ya vista (%s/%s); sin repetir aviso",
-                     monitor_id, count, PAGE_REPEAT_CONFIRMATIONS)
-            return ""
+        if signature != snapshot["hash"]:
+            log.info("%s | Version de texto ya conocida; sin repetir aviso", monitor_id)
+        # La referencia pasa a la version realmente consultada, para que
+        # el proximo contenido desconocido se compare con la pagina visible.
+        snapshot["blocks"] = blocks
+        snapshot["hash"] = signature
+        remember_variant(recent, signature)
+        return ""
 
     description = describe_text_change(snapshot["blocks"], blocks)
     snapshot["blocks"] = blocks
     snapshot["hash"] = signature
-    snapshot.pop("candidate", None)
     remember_variant(recent, signature)
     return description
 
