@@ -6,6 +6,7 @@ import re
 import sys
 
 from pathlib import Path
+from difflib import SequenceMatcher
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit, unquote
@@ -232,12 +233,13 @@ def queue_event(memory, monitor, event):
 def build_message(event, monitor):
 
     document = event.get("document")
+    title_limit = 2600 if event["type"] == "Actualización de la página" else 1500
 
     message = (
         "🧭 OPOBRÚJULA MONITOR\n\n"
         f"🔔 {event['type']}\n\n"
         f"🏛 {monitor['name']}\n\n"
-        f"📄 {event['title'][:1500]}\n\n"
+        f"📄 {event['title'][:title_limit]}\n\n"
         f"🕒 {event['date']}\n\n"
         f"🔗 Fuente oficial:\n{monitor['url']}"
     )
@@ -405,6 +407,162 @@ def process_pending(
     save_state(state)
 
     return not remaining
+
+
+# ============================================================
+# CAMBIOS DE TEXTO: COMPARACION Y CONTROL DE VERSIONES
+# ============================================================
+
+# Una version ya vista debe reaparecer de forma estable antes de volver
+# a anunciarse. Las novedades de texto y los enlaces/PDF nuevos no esperan.
+PAGE_VARIANTS_LIMIT = 40
+PAGE_REPEAT_CONFIRMATIONS = 3
+
+
+def remember_variant(history, value):
+    if value:
+        history[:] = [item for item in history if item != value]
+        history.append(value)
+        del history[:-PAGE_VARIANTS_LIMIT]
+
+
+def _short_changed_parts(before, after):
+    """Si cambia una frase larga, mostrar la zona modificada con contexto."""
+    if max(len(before), len(after)) <= 320:
+        return before, after
+    old, new = before.split(), after.split()
+    prefix = 0
+    while prefix < min(len(old), len(new)) and old[prefix] == new[prefix]:
+        prefix += 1
+    suffix = 0
+    while (suffix < min(len(old), len(new)) - prefix
+           and old[-1 - suffix] == new[-1 - suffix]):
+        suffix += 1
+
+    def excerpt(words):
+        start = max(0, prefix - 5)
+        end = min(len(words), len(words) - suffix + 5)
+        return (("… " if start else "") + " ".join(words[start:end])
+                + (" …" if end < len(words) else ""))
+
+    return excerpt(old), excerpt(new)
+
+
+def _format_diff_section(label, fragments, limit):
+    if not fragments:
+        return ""
+    # Reservar espacio para indicar explicitamente si hay mas diferencias.
+    header = f"{label} ({len(fragments)}):"
+    result = header
+    shown = 0
+    for fragment in fragments:
+        remaining = limit - len(result) - 48
+        if remaining < 35:
+            break
+        value = fragment[:min(420, remaining - 3)]
+        result += "\n• " + value
+        if len(value) < len(fragment):
+            result += "…"
+        shown += 1
+    if shown < len(fragments):
+        result += f"\n… y {len(fragments) - shown} fragmentos más."
+    return result
+
+
+def describe_text_change(previous, current):
+    added, removed = [], []
+    matcher = SequenceMatcher(None, previous, current, autojunk=False)
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "equal":
+            continue
+        old, new = previous[i1:i2], current[j1:j2]
+        if tag == "replace" and len(old) == len(new) == 1:
+            before, after = _short_changed_parts(old[0], new[0])
+            removed.append(before)
+            added.append(after)
+        else:
+            removed.extend(old)
+            added.extend(new)
+    budget = 650 if added and removed else 1250
+    return "\n\n".join(part for part in (
+        _format_diff_section("➕ Añadido / texto nuevo", added, budget),
+        _format_diff_section("➖ Eliminado / texto anterior", removed, budget)
+    ) if part)
+
+
+def compare_web_text(memory, current, monitor_id):
+    """Mantener la ultima version aceptada y evitar avisos por alternancia.
+
+    El text_hash y los links originales siguen reflejando la consulta real.
+    Se crea la primera copia sin inventar el texto historico que no existia.
+    """
+    blocks = current["text_blocks"]
+    signature = Detector.hash_content(" ".join(blocks))
+    raw_hash = current["text_hash"]
+    snapshot = memory.get("page_text")
+    if not isinstance(snapshot, dict) or snapshot.get("version") != 1:
+        snapshot = {
+            "version": 1,
+            "blocks": blocks,
+            "hash": signature,
+            "recent": [signature],
+            "legacy_raw": memory.get("text_hash", ""),
+        }
+        memory["page_text"] = snapshot
+        if memory.get("initialized"):
+            log.info("%s | Primera copia de texto: referencias antiguas conservadas", monitor_id)
+            # Si ha cambiado justo durante la instalación, no silenciar
+            # por completo una posible novedad que aun no podemos comparar.
+            if snapshot["legacy_raw"] and snapshot["legacy_raw"] != raw_hash:
+                return ("Se detectó una diferencia desde la consulta anterior. "
+                        "Es la primera copia de texto de la nueva versión; "
+                        "no existe una copia anterior para mostrar el detalle. "
+                        "Consulta la fuente oficial. A partir de ahora se mostrarán las diferencias.")
+        return ""
+
+    recent = snapshot.setdefault("recent", [])
+    if signature == snapshot["hash"]:
+        snapshot.pop("candidate", None)
+        snapshot["blocks"] = blocks
+        remember_variant(recent, signature)
+        return ""
+
+    # Una version nueva se anuncia ya en esta consulta. Para una que ya
+    # conocemos, esperamos tres consultas consecutivas (no tres en total).
+    repeated = signature in recent or raw_hash == snapshot.get("legacy_raw")
+    if repeated:
+        candidate = snapshot.get("candidate", {})
+        count = candidate.get("count", 0) + 1 if candidate.get("hash") == signature else 1
+        snapshot["candidate"] = {"hash": signature, "count": count}
+        if count < PAGE_REPEAT_CONFIRMATIONS:
+            log.info("%s | Version de texto ya vista (%s/%s); sin repetir aviso",
+                     monitor_id, count, PAGE_REPEAT_CONFIRMATIONS)
+            return ""
+
+    description = describe_text_change(snapshot["blocks"], blocks)
+    snapshot["blocks"] = blocks
+    snapshot["hash"] = signature
+    snapshot.pop("candidate", None)
+    remember_variant(recent, signature)
+    return description
+
+
+def describe_new_links(new_links):
+    if not new_links:
+        return ""
+    result = "🔗 Nuevos enlaces:"
+    shown = 0
+    for item in new_links[:5]:
+        # No cortar una URL a la mitad. El enlace oficial sigue en el mensaje.
+        title, url = item.rsplit("\n", 1)
+        line = "\n\n" + title[:180] + "\n" + url
+        if len(result) + len(line) > 1050:
+            break
+        result += line
+        shown += 1
+    if shown < len(new_links):
+        result += f"\n… y {len(new_links) - shown} enlaces más en la fuente oficial."
+    return result
 
 
 # ============================================================
@@ -587,59 +745,92 @@ def scan_monitor(
     # DETECCION DE CAMBIOS DE TEXTO Y ENLACES
     # ========================================================
 
-    text_changed = (
-        memory["text_hash"]
-        and memory["text_hash"]
-        != current["text_hash"]
+    # Solo los monitores web que detectan texto usan las nuevas copias.
+    # BOE y los indices DGFP con deteccion de texto desactivada no cambian.
+    detailed_text = (
+        monitor.get("type", "web") == "web"
+        and settings.get("detect_text_changes", True)
+        and isinstance(current.get("text_blocks"), list)
     )
 
-    new_links = [
-        title + "\n" + url
-
-        for url, title in current["links"].items()
-
-        if url not in memory["links"]
-
-        and url not in current["documents"]
-    ]
-
-    if (
-        notify
-
-        and settings.get(
-            "detect_text_changes",
-            True
-        )
-
-        and (text_changed or new_links)
-
-        and (
-            document_changes == 0
-            or new_links
-        )
-    ):
-
-        description = (
-            "Se han detectado cambios "
-            "en el contenido de la página oficial."
-        )
-
-        if new_links:
-
-            description += (
-                "\n\nNuevos enlaces:\n"
-                + "\n\n".join(new_links[:5])
-            )
-
-        queue_event(
-            memory,
-            monitor,
-            {
+    if detailed_text:
+        # Los enlaces ya vistos no vuelven a ser nuevos si una respuesta
+        # del servidor desaparece momentaneamente y despues reaparece.
+        seen = set(memory.get("seen_page_links", memory["links"]))
+        new_links = [
+            title + "\n" + url
+            for url, title in current["links"].items()
+            if url not in seen and url not in current["documents"]
+        ]
+        memory["seen_page_links"] = sorted(seen | set(current["links"]))
+        text_details = compare_web_text(memory, current, monitor_id)
+        if notify and (text_details or new_links) and (document_changes == 0 or new_links):
+            description = "\n\n".join(part for part in (
+                text_details, describe_new_links(new_links)
+            ) if part)
+            queue_event(memory, monitor, {
                 "type": "Actualización de la página",
                 "title": description,
                 "date": now(config)
-            }
+            })
+        if text_details:
+            log.info("%s | Cambio de texto con diferencias identificadas", monitor_id)
+    else:
+        # Compatibilidad si se instala monitor.py antes que detector.py,
+        # y comportamiento original del BOE y otros detectores.
+        text_changed = (
+            memory["text_hash"]
+            and memory["text_hash"]
+            != current["text_hash"]
         )
+
+        new_links = [
+            title + "\n" + url
+
+            for url, title in current["links"].items()
+
+            if url not in memory["links"]
+
+            and url not in current["documents"]
+        ]
+
+        if (
+            notify
+
+            and settings.get(
+                "detect_text_changes",
+                True
+            )
+
+            and (text_changed or new_links)
+
+            and (
+                document_changes == 0
+                or new_links
+            )
+        ):
+
+            description = (
+                "Se han detectado cambios "
+                "en el contenido de la página oficial."
+            )
+
+            if new_links:
+
+                description += (
+                    "\n\nNuevos enlaces:\n"
+                    + "\n\n".join(new_links[:5])
+                )
+
+            queue_event(
+                memory,
+                monitor,
+                {
+                    "type": "Actualización de la página",
+                    "title": description,
+                    "date": now(config)
+                }
+            )
 
     # ========================================================
     # GUARDAR ESTADO

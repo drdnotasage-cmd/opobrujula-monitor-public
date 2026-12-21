@@ -169,9 +169,24 @@ class Detector:
                 "La página no contiene datos válidos"
             )
 
+        # Copia de texto para comparar versiones, sin cambiar el hash antiguo,
+        # los documentos ni los enlaces que utiliza el descubrimiento DGFP.
+        if urlsplit(response.url).hostname == "digital.gob.es":
+            for control in container.select("span.dnt-open, span.dnt-close"):
+                if self.normalize(control.get_text(" ", strip=True)) in (
+                    "Mostrar secciones", "Ocultar secciones"
+                ):
+                    control.decompose()
+
+        text_blocks = [
+            self.normalize(part) for part in container.stripped_strings
+            if self.normalize(part)
+        ]
+
         return {
             "text": text,
             "text_hash": self.hash_content(text),
+            "text_blocks": text_blocks,
             "documents": documents,
             "links": links
         }
