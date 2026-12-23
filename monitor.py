@@ -4,6 +4,7 @@ import logging
 import tempfile
 import re
 import sys
+from requests import exceptions as request_errors
 
 from pathlib import Path
 from difflib import SequenceMatcher
@@ -13,7 +14,7 @@ from urllib.parse import urlsplit, unquote
 
 from detector import Detector
 from detector_boe import BOEDetector
-from notificador import TelegramNotifier
+from notificador import TelegramNotifier, TelegramError
 
 
 # ============================================================
@@ -31,6 +32,84 @@ logging.basicConfig(
 )
 
 log = logging.getLogger("OpoBrujula")
+
+
+# ============================================================
+# DIAGNOSTICOS SEGUROS (el repositorio y sus registros son publicos)
+# ============================================================
+
+class MonitorDiagnosticError(RuntimeError):
+    def __init__(self, stage, detail, original_type="RuntimeError"):
+        super().__init__(detail)
+        self.stage = stage
+        self.detail = detail
+        self.original_type = original_type
+
+
+def safe_error_reason(error):
+    # Nunca publicar str(error), respuestas HTTP o URLs de Telegram sin filtrar.
+    if isinstance(error, MonitorDiagnosticError):
+        return error.detail
+    if isinstance(error, request_errors.HTTPError):
+        response = error.response
+        code = response.status_code if response is not None else None
+        return f"HTTP {code}" if isinstance(code, int) else "Error HTTP"
+    if isinstance(error, request_errors.ConnectTimeout):
+        return "Tiempo de espera agotado al conectar"
+    if isinstance(error, request_errors.ReadTimeout):
+        return "Tiempo de espera agotado al recibir datos"
+    if isinstance(error, request_errors.Timeout):
+        return "Tiempo de espera agotado"
+    if isinstance(error, request_errors.SSLError):
+        return "Error de certificado SSL/TLS"
+    if isinstance(error, request_errors.ConnectionError):
+        return "Error de conexión"
+    if isinstance(error, request_errors.JSONDecodeError):
+        return "Respuesta JSON no válida"
+    if isinstance(error, TelegramError):
+        msg = str(error)
+        match = re.match(r"Telegram HTTP (\d{3}):", msg)
+        if match:
+            code = int(match.group(1))
+            known = {400: "solicitud o tema inválido", 401: "autenticación inválida",
+                     403: "acceso denegado o permisos insuficientes", 429: "límite de envíos"}
+            return f"Telegram HTTP {code}" + (f" ({known[code]})" if code in known else "")
+        if "Límite de envíos" in msg:
+            return "Telegram: límite de envíos"
+        if "conexión con Telegram" in msg:
+            return "Telegram: error de conexión"
+        return "Telegram: envío no completado"
+    if isinstance(error, RuntimeError):
+        msg = str(error)
+        if msg.startswith("No se encuentra el selector:"):
+            return "No se encuentra el selector de contenido"
+        for reason in ("La página no contiene datos válidos", "El documento devuelve una página HTML",
+                       "Documento demasiado grande", "Documento vacío", "Respuesta inesperada de la API BOE"):
+            if msg == reason:
+                return reason
+    return type(error).__name__
+
+
+def safe_document_reference(url):
+    # Solo host y ruta pública, sin credenciales, parámetros ni fragmentos.
+    try:
+        parsed = urlsplit(url)
+        host = parsed.hostname or ""
+        if parsed.scheme not in ("http", "https") or not host or host == "api.telegram.org":
+            return "Documento"
+        path = re.sub(r"[\x00-\x1f\x7f]", "", parsed.path)
+        # Un enlace ajeno a las fuentes oficiales podría incluir datos privados.
+        if not (host == "boe.es" or host.endswith(".boe.es") or host.endswith(".gob.es") or host == "gob.es"):
+            return host + " (ruta omitida)"
+        return (host + path)[:360]
+    except (ValueError, TypeError):
+        return "Documento"
+
+
+def diagnostic_detail(error):
+    if isinstance(error, MonitorDiagnosticError):
+        return error.stage, error.detail, error.original_type
+    return "Monitorización", safe_error_reason(error), type(error).__name__
 
 
 # ============================================================
@@ -279,6 +358,7 @@ def process_pending(
 
             chat_id, thread_id = resolve_destination(delivery)
 
+            stage = "Envío de mensaje a Telegram"
             try:
 
                 # Enviar mensaje y enlace oficial
@@ -310,6 +390,7 @@ def process_pending(
 
                             if downloaded is None:
 
+                                stage = "Descarga de adjunto"
                                 downloaded = (
                                     detector.download_document(
                                         document["url"],
@@ -328,6 +409,7 @@ def process_pending(
                             ):
                                 raise
 
+                            stage = "Envío de aviso de tamaño a Telegram"
                             telegram.send_message(
                                 chat_id,
                                 (
@@ -354,6 +436,7 @@ def process_pending(
                                     "desde su deteccion"
                                 )
 
+                            stage = "Preparación de adjunto"
                             with tempfile.TemporaryDirectory() as tmp:
 
                                 path = (
@@ -374,6 +457,7 @@ def process_pending(
                                     + document["url"]
                                 )
 
+                                stage = "Envío de adjunto a Telegram"
                                 telegram.send_document(
                                     chat_id,
                                     path,
@@ -385,14 +469,17 @@ def process_pending(
 
                     save_state(state)
 
+                if delivery.pop("last_error_detail", None):
+                    save_state(state)
+
             except Exception as error:
 
-                log.error(
-                    "Error de envio en %s | Destino: %s | %s",
-                    monitor["id"],
-                    delivery["destination"],
-                    type(error).__name__
-                )
+                detail = f"{stage}: {safe_error_reason(error)}"
+                if document and stage == "Descarga de adjunto":
+                    detail += f" | {safe_document_reference(document['url'])}"
+                delivery["last_error_detail"] = detail
+                log.error("Error de envio en %s | Destino: %s | %s",
+                          monitor["id"], delivery["destination"], detail)
 
         completed = all(
             delivery["message_sent"]
@@ -596,7 +683,11 @@ def scan_monitor(
 
     # Consultar pagina o API
 
-    current = detector.scan(monitor)
+    try:
+        current = detector.scan(monitor)
+    except Exception as error:
+        stage = "Consulta de API BOE" if monitor.get("type") == "boe" else "Consulta o lectura de página"
+        raise MonitorDiagnosticError(stage, safe_error_reason(error), type(error).__name__) from None
 
     first_run = not memory["initialized"]
 
@@ -611,6 +702,7 @@ def scan_monitor(
     document_changes = 0
 
     download_errors = 0
+    download_details = []
 
     known = memory["documents"]
 
@@ -650,21 +742,18 @@ def scan_monitor(
 
                     download_errors += 1
 
-                    log.warning(
-                        "No se pudo verificar: %s",
-                        url
-                    )
+                    detail = f"{safe_error_reason(error)} | {safe_document_reference(url)}"
+                    download_details.append(detail)
+                    log.warning("No se pudo verificar: %s", detail)
 
                     continue
 
-            except Exception:
+            except Exception as error:
 
                 download_errors += 1
-
-                log.warning(
-                    "No se pudo descargar: %s",
-                    url
-                )
+                detail = f"{safe_error_reason(error)} | {safe_document_reference(url)}"
+                download_details.append(detail)
+                log.warning("No se pudo descargar: %s", detail)
 
                 continue
 
@@ -728,10 +817,8 @@ def scan_monitor(
 
     if first_run and download_errors:
 
-        raise RuntimeError(
-            "Inicializacion incompleta: "
-            "hay documentos sin verificar"
-        )
+        raise MonitorDiagnosticError("Inicialización / verificación documental",
+                                     f"{download_errors} documento(s) sin verificar. {download_details[0]}")
 
     # ========================================================
     # DETECCION DE CAMBIOS DE TEXTO Y ENLACES
@@ -859,15 +946,24 @@ def scan_monitor(
 
     if download_errors or not delivered:
 
-        raise RuntimeError(
-            "Comprobacion o notificacion incompleta"
-        )
+        causes = []
+        if download_errors:
+            causes.append(f"{download_errors} documento(s) sin verificar: {download_details[0]}")
+        if not delivered:
+            pending_errors = [f"{delivery['destination']}: {delivery.get('last_error_detail', 'entrega pendiente')}"
+                              for event in memory.get("pending", []) for delivery in event.get("deliveries", [])
+                              if not (delivery.get("message_sent") and delivery.get("file_sent"))]
+            causes.append(f"{len(pending_errors)} entrega(s) pendiente(s): " + (pending_errors[0] if pending_errors else "sin detalle"))
+        stage = "Verificación documental y entrega" if download_errors and not delivered else ("Verificación documental" if download_errors else "Entrega de avisos")
+        raise MonitorDiagnosticError(stage, " | ".join(causes)[:1000])
 
     memory["last_success"] = now(config)
 
     memory["errors"] = 0
 
     memory.pop("last_error", None)
+    memory.pop("last_error_stage", None)
+    memory.pop("last_error_detail", None)
 
     save_state(state)
 
@@ -895,7 +991,11 @@ def report_error(
         memory.get("errors", 0) + 1
     )
 
-    memory["last_error"] = type(error).__name__
+    stage, detail, original_type = diagnostic_detail(error)
+    memory["last_error"] = original_type
+    memory["last_error_stage"] = stage
+    memory["last_error_detail"] = detail
+    log.error("Diagnóstico %s | %s | %s", monitor["id"], stage, detail)
 
     memory["last_check"] = now(config)
 
@@ -914,6 +1014,9 @@ def report_error(
         "Error de monitorización\n\n"
         f"🏛 Página: {monitor['name']}\n\n"
         f"❌ Fallos consecutivos: {memory['errors']}\n"
+        f"🔎 Fase: {stage}\n"
+        f"Motivo: {detail}\n"
+        f"Última comprobación correcta: {memory.get('last_success', 'Sin registro')}\n"
         f"🕒 Fecha: {now(config)}\n\n"
         f"🔗 {monitor['url']}"
     )
