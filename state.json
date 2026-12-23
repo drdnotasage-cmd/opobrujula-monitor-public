@@ -30,16 +30,22 @@
           "hash": "0f5da05e298df22ecdcd979f84786469ee0aa5eda5e43304ea39be19cd7be82b",
           "title": "Resolución de 24 de noviembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 3 de noviembre de 2026, por la que se publica la relación de aspirantes que han superado el proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Administrativo de la Administración de la Seguridad Social, convocado por Resolución de 22 de diciembre de 2025.",
           "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25408.pdf"
+        },
+        "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26950.pdf": {
+          "hash": "44da47ec900415852dc906e3f6bd00e16ad42f9f3ab9d485c9050508019a60fc",
+          "title": "Resolución de 3 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo General Administrativo de la Administración del Estado, especialidad de Agentes de la Hacienda Pública.",
+          "url": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26950.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "23/12/2026 07:37:38",
-      "last_error": "ConnectTimeout",
-      "last_success": "23/12/2026 07:23:09",
-      "links": {},
+      "last_check": "23/12/2026 07:39:05",
+      "last_success": "23/12/2026 07:39:10",
+      "links": {
+        "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26950.pdf": "Resolución de 3 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo General Administrativo de la Administración del Estado, especialidad de Agentes de la Hacienda Pública."
+      },
       "pending": [],
-      "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "text_hash": "e9d7eaa71a65704891afac81af0e0fd88ac40e6d25dee02c530c2339ecdb2d96"
     },
     "funcion_publica": {
       "documents": {
@@ -161,8 +167,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "23/12/2026 07:35:26",
-      "last_success": "23/12/2026 07:35:26",
+      "last_check": "23/12/2026 07:39:04",
+      "last_success": "23/12/2026 07:39:04",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -643,8 +649,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "23/12/2026 07:37:39",
-      "last_success": "23/12/2026 07:37:39",
+      "last_check": "23/12/2026 07:39:11",
+      "last_success": "23/12/2026 07:39:11",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-ADM-DEF-SA-ALF_GEN.pdf": "Relación definitiva de aspirantes admitidos",
@@ -1214,11 +1220,10 @@
           "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "23/12/2026 07:32:40",
-      "last_error": "RuntimeError",
-      "last_success": "23/12/2026 07:22:49",
+      "last_check": "23/12/2026 07:38:38",
+      "last_success": "23/12/2026 07:38:38",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
@@ -1875,11 +1880,10 @@
           "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
         }
       },
-      "errors": 1,
+      "errors": 0,
       "initialized": true,
-      "last_check": "23/12/2026 07:35:24",
-      "last_error": "RuntimeError",
-      "last_success": "23/12/2026 07:23:07",
+      "last_check": "23/12/2026 07:39:03",
+      "last_success": "23/12/2026 07:39:03",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
         "https://boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf": "Resolución de 18 de diciembre de 2025",
