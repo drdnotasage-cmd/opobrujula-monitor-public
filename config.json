@@ -2,8 +2,8 @@
   "project_name": "OpoBrújula Monitor",
   "timezone": "Europe/Madrid",
   "settings": {
-    "request_timeout": 30,
-    "max_retries": 3,
+    "request_timeout": 15,
+    "max_retries": 1,
     "send_links": true,
     "send_files": true,
     "detect_new_documents": true,
