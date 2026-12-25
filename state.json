@@ -47,9 +47,9 @@
           "url": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27158.pdf"
         }
       },
-      "errors": 1,
+      "errors": 2,
       "initialized": true,
-      "last_check": "25/12/2026 11:30:25",
+      "last_check": "25/12/2026 11:35:49",
       "last_error": "ConnectTimeout",
       "last_error_detail": "Tiempo de espera agotado al conectar",
       "last_error_stage": "Consulta de API BOE",
@@ -180,8 +180,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "25/12/2026 11:29:55",
-      "last_success": "25/12/2026 11:29:55",
+      "last_check": "25/12/2026 11:35:19",
+      "last_success": "25/12/2026 11:35:19",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -662,8 +662,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "25/12/2026 11:30:25",
-      "last_success": "25/12/2026 11:30:25",
+      "last_check": "25/12/2026 11:35:49",
+      "last_success": "25/12/2026 11:35:49",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/concurso-estabilizacion/ADVO-C-2023-ADM-DEF-SA-ALF_GEN.pdf": "Relación definitiva de aspirantes admitidos",
@@ -1233,9 +1233,9 @@
           "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
         }
       },
-      "errors": 1,
+      "errors": 2,
       "initialized": true,
-      "last_check": "25/12/2026 11:29:01",
+      "last_check": "25/12/2026 11:34:18",
       "last_error": "RuntimeError",
       "last_error_detail": "2 documento(s) sin verificar: Tiempo de espera agotado al conectar | boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf",
       "last_error_stage": "Verificación documental",
@@ -1896,9 +1896,9 @@
           "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
         }
       },
-      "errors": 1,
+      "errors": 2,
       "initialized": true,
-      "last_check": "25/12/2026 11:29:54",
+      "last_check": "25/12/2026 11:35:18",
       "last_error": "RuntimeError",
       "last_error_detail": "1 documento(s) sin verificar: Tiempo de espera agotado al conectar | boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf",
       "last_error_stage": "Verificación documental",
