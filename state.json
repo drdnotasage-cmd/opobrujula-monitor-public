@@ -47,9 +47,12 @@
           "url": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27158.pdf"
         }
       },
-      "errors": 0,
+      "errors": 1,
       "initialized": true,
-      "last_check": "25/12/2026 08:08:13",
+      "last_check": "25/12/2026 08:15:31",
+      "last_error": "ConnectTimeout",
+      "last_error_detail": "Tiempo de espera agotado al conectar",
+      "last_error_stage": "Consulta de API BOE",
       "last_success": "25/12/2026 08:08:13",
       "links": {
         "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27158.pdf": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación definitiva de aspirantes que han aprobado en el proceso selectivo para ingreso, por promoción interna, en el Cuerpo Administrativo de la Administración de la Seguridad Social, convocado por Resolución de 22 de diciembre de 2025."
@@ -177,8 +180,8 @@
       },
       "errors": 0,
       "initialized": true,
-      "last_check": "25/12/2026 08:08:12",
-      "last_success": "25/12/2026 08:08:12",
+      "last_check": "25/12/2026 08:15:01",
+      "last_success": "25/12/2026 08:15:01",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/PREGUNTASFRECUENTESNOMBRAMIENTOSPARAWEB11enero.pdf.pdf": "Preguntas frecuentes",
         "https://digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/Instrucciones%20complementarias%20emisión%20certificados%20(estabilización%202022%20discapacidad).pdf": "Instrucciones complementarias expedición certificados de méritos proceso estabilización cuerpos y escalas AGE - Cupo de reserva de personas con discapacidad-",
@@ -657,9 +660,12 @@
           "url": "https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/Acceso-Empleo-Publico/Convocatorias-Personal-Funcionario/Cuerpos-escalas-generales/ADVO-2020-2021-2022/INSTRUCCIONES.pdf.pdf"
         }
       },
-      "errors": 0,
+      "errors": 1,
       "initialized": true,
-      "last_check": "25/12/2026 08:08:15",
+      "last_check": "25/12/2026 08:15:32",
+      "last_error": "RuntimeError",
+      "last_error_detail": "1 documento(s) sin verificar: HTTP 404 | digital.gob.es/content/dam/portal-mtdfp/sgorh/funcionarios-/procesos-generales/estabilizaci%C3%B3n-admvo/report_Relaci%C3%B3n%20de%20persona%20aprobada%20C1_CGAAE_GENERAL.pdf",
+      "last_error_stage": "Verificación documental",
       "last_success": "25/12/2026 08:08:15",
       "links": {
         "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/empleo-publico/dgfp/acceso-empleo-publico/convocatorias-personal-funcionario/generales/convocatorias-2021/advo-2020--2021-y-2022/Convocatoria.pdf.pdf": "BOE 10 de julio de 2024",
@@ -1230,9 +1236,12 @@
           "url": "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22916.pdf"
         }
       },
-      "errors": 0,
+      "errors": 1,
       "initialized": true,
-      "last_check": "25/12/2026 08:07:50",
+      "last_check": "25/12/2026 08:14:06",
+      "last_error": "RuntimeError",
+      "last_error_detail": "2 documento(s) sin verificar: Tiempo de espera agotado al conectar | boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf",
+      "last_error_stage": "Verificación documental",
       "last_success": "25/12/2026 08:07:50",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-administrativo-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
@@ -1890,9 +1899,12 @@
           "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/report_Resoluci%C3%B3n%20superan%20ejercicio%20%C3%BAnico%20AUX-L.pdf"
         }
       },
-      "errors": 0,
+      "errors": 1,
       "initialized": true,
-      "last_check": "25/12/2026 08:08:11",
+      "last_check": "25/12/2026 08:15:00",
+      "last_error": "RuntimeError",
+      "last_error_detail": "1 documento(s) sin verificar: Tiempo de espera agotado al conectar | boe.es/boe/dias/2025/12/22/pdfs/BOE-A-2025-26262.pdf",
+      "last_error_stage": "Verificación documental",
       "last_success": "25/12/2026 08:08:11",
       "links": {
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7939&lang=es_es&readid=inap__richText&readclass=node__content&url=https%3A%2F%2Fsede.inap.gob.es%2Fes%2Fprocedimientos-y-servicios%2Fseleccion%2Fprocesos-selectivos-de-cuerpos-y-escalas-generales%2Fcuerpo-general-auxiliar-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025": "Escuchar",
